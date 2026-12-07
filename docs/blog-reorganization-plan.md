@@ -1,6 +1,6 @@
 # Blog文章体系与目录重规划
 
-日期：2026-12-07。状态：8个主题目录已调整；编程与算法已按确认方案整理为33篇，框架与组件已按确认方案由45篇整理为25篇，其余主题的合并、导读与归档仍为后续规划。
+日期：2026-12-07。状态：8个主题目录已调整；编程与算法已按确认方案整理为33篇，框架与组件已按确认方案由45篇整理为25篇，数据库与分布式已按确认方案由34篇整理为20篇，其余主题的合并、导读与归档仍为后续规划。
 
 ## 整理目标
 
@@ -20,7 +20,7 @@
 
 ## 当前目录（已调整）
 
-已采用两层编号目录，兼容现有README遍历和Hexo分类工具。目录调整阶段保留了261篇独立文章；随后编程与算法按确认方案由50篇整理为33篇。该模块当前方案见[编程与算法调整记录](programming-article-reorganization.md)，框架与组件当前方案见[框架与组件调整记录](framework-article-reorganization.md)。下文全站合并清单保留为初版规划快照。
+已采用两层编号目录，兼容现有README遍历和Hexo分类工具。目录调整阶段保留了261篇独立文章；随后编程与算法按确认方案由50篇整理为33篇。该模块当前方案见[编程与算法调整记录](programming-article-reorganization.md)，框架与组件当前方案见[框架与组件调整记录](framework-article-reorganization.md)。数据库与分布式当前方案见[数据库与分布式调整记录](database-article-reorganization.md)。下文全站合并清单保留为初版规划快照。
 
 ```text
 blog/
@@ -218,8 +218,8 @@ blog/
 
 来源：
 
-- [MQ积压2亿了](<../blog/3.数据库与分布式/4.消息队列/7.MQ积压2亿了.md>)
-- [MQ消费出现陡增和断崖](<../blog/3.数据库与分布式/4.消息队列/8.MQ消费出现陡增和断崖.md>)
+- [MQ积压2亿了](<../blog/3.数据库与分布式/4.消息队列/1.消息队列消费：顺序保障、积压与位点异常.md#backlog-case>)
+- [MQ消费出现陡增和断崖](<../blog/3.数据库与分布式/4.消息队列/1.消息队列消费：顺序保障、积压与位点异常.md#offset-case>)
 
 章节顺序：生产与消费速率 → 积压案例 → 消费速率突变案例 → 指标观察与恢复验证；Kafka顺序消费独立保留。
 
@@ -391,9 +391,9 @@ blog/
 
 来源：
 
-- [explain](<../blog/3.数据库与分布式/1.MySQL/6.explain.md>)
-- [Mysql优化](<../blog/3.数据库与分布式/1.MySQL/7.Mysql优化.md>)
-- [Mysql索引优化](<../blog/3.数据库与分布式/1.MySQL/11.Mysql索引优化.md>)
+- [explain](<../blog/3.数据库与分布式/1.MySQL/4.MySQL执行计划与查询优化.md#explain>)
+- [Mysql优化](<../blog/3.数据库与分布式/1.MySQL/4.MySQL执行计划与查询优化.md#query-optimization>)
+- [Mysql索引优化](<../blog/3.数据库与分布式/1.MySQL/4.MySQL执行计划与查询优化.md#index-design>)
 
 章节顺序：优化目标 → explain字段 → 索引选择 → SQL与索引调整 → 前后验证；B+树原理独立保留。
 
@@ -403,8 +403,8 @@ blog/
 
 来源：
 
-- [left_join时on后多条件AND](<../blog/3.数据库与分布式/1.MySQL/10.left_join时on后多条件AND.md>)
-- [Mysql对Null的判断](<../blog/3.数据库与分布式/1.MySQL/12.Mysql对Null的判断.md>)
+- [left_join时on后多条件AND](<../blog/3.数据库与分布式/1.MySQL/5.SQL语义：LEFTJOIN与NULL.md#left-join-semantics>)
+- [Mysql对Null的判断](<../blog/3.数据库与分布式/1.MySQL/5.SQL语义：LEFTJOIN与NULL.md#null-semantics>)
 
 章节顺序：LEFT JOIN与过滤位置 → ON条件 → NULL语义 → 最小SQL示例与结果对照。
 
@@ -414,8 +414,8 @@ blog/
 
 来源：
 
-- [Mysql事务及其隔离级别](<../blog/3.数据库与分布式/1.MySQL/4.Mysql事务及其隔离级别.md>)
-- [MVCC的InnoDB实现](<../blog/3.数据库与分布式/1.MySQL/5.MVCC的InnoDB实现.md>)
+- [Mysql事务及其隔离级别](<../blog/3.数据库与分布式/1.MySQL/2.MySQL事务隔离、MVCC与事务验证.md#transaction-isolation>)
+- [MVCC的InnoDB实现](<../blog/3.数据库与分布式/1.MySQL/2.MySQL事务隔离、MVCC与事务验证.md#innodb-mvcc>)
 
 章节顺序：隔离问题 → 隔离级别 → 一致性读 → MVCC实现 → 实验与适用边界。
 
@@ -425,8 +425,8 @@ blog/
 
 来源：
 
-- [Mysql_InnoDB锁](<../blog/3.数据库与分布式/1.MySQL/3.Mysql_InnoDB锁.md>)
-- [InnoDb死锁分析](<../blog/3.数据库与分布式/1.MySQL/8.InnoDb死锁分析.md>)
+- [Mysql_InnoDB锁](<../blog/3.数据库与分布式/1.MySQL/3.InnoDB锁机制与死锁分析.md#innodb-locks>)
+- [InnoDb死锁分析](<../blog/3.数据库与分布式/1.MySQL/3.InnoDB锁机制与死锁分析.md#deadlock-cases>)
 
 章节顺序：锁类型 → 锁定范围 → 死锁案例 → 日志分析 → 避免与恢复。
 
@@ -436,8 +436,8 @@ blog/
 
 来源：
 
-- [ES索引分片数设置原则](<../blog/3.数据库与分布式/3.Elasticsearch/1.ES索引分片数设置原则.md>)
-- [ES分片和副本](<../blog/3.数据库与分布式/3.Elasticsearch/4.ES分片和副本.md>)
+- [ES索引分片数设置原则](<../blog/3.数据库与分布式/3.Elasticsearch/1.Elasticsearch分片、副本与容量规划.md#es-capacity>)
+- [ES分片和副本](<../blog/3.数据库与分布式/3.Elasticsearch/1.Elasticsearch分片、副本与容量规划.md#es-shards>)
 
 章节顺序：分片副本职责 → 写入和查询路径 → 分片数量与大小 → 日增长量和保留时间 → 容量估算；注明原有经验的ES版本。
 
@@ -694,7 +694,7 @@ blog/
 | [CA认证的证书为什么还需要手动导入？](<../blog/4.系统网络与安全/5.加密与认证/12.CA认证的证书为什么还需要手动导入？.md>) | 合并 | M34 | `blog/4.系统网络与安全/5.加密与认证/Java证书信任链与证书管理.md` |
 | [Http上传文件的Content-Type格式](<../blog/4.系统网络与安全/2.HTTP与网络/13.Http上传文件的Content-Type格式.md>) | 合并 | M37 | `blog/4.系统网络与安全/2.HTTP与网络/HTTP请求体与消息边界.md` |
 | [nginx反向代理自调用时小心Header里的host](<../blog/4.系统网络与安全/3.Nginx/14.nginx反向代理自调用时小心Header里的host.md>) | 保留 | — | `blog/4.系统网络与安全/3.Nginx/nginx反向代理自调用时小心Header里的host.md` |
-| [Webmethod的IS加入Cluster异常](<../blog/3.数据库与分布式/5.分布式原理/15.Webmethod的IS加入Cluster异常.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/Webmethod的IS加入Cluster异常.md` |
+| [Webmethod的IS加入Cluster异常](<../blog/3.数据库与分布式/5.分布式原理/6.WebMethods集群连接异常排查.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/Webmethod的IS加入Cluster异常.md` |
 | [proxool的log4j冲突](<../blog/2.框架与组件/6.日志/1.SLF4J加载、桥接与日志冲突排查.md#proxool-case>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
 | [el中函数调用结果始终为null](<../blog/2.框架与组件/5.Camel与表达式/2.流程执行异常排查：EL分支、环境配置与Camel启动.md#el-branch-case>) | 合并 | M43 | `blog/2.框架与组件/5.Camel与表达式/EL表达式排查：配置匹配与条件分支.md` |
 | [Debug时科学观察变量](<../blog/5.架构与工程实践/6.问题排查方法/2.Debug时科学观察变量.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
@@ -708,8 +708,8 @@ blog/
 | [签名验证异常](<../blog/4.系统网络与安全/2.HTTP与网络/4.签名验证异常.md>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
 | [HttpClient未设置connectTimeout导致线程池耗尽](<../blog/2.框架与组件/4.HttpClient/2.HttpClient超时配置与故障排查.md#thread-exhaustion-case>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient未设置connectTimeout导致线程池耗尽.md` |
 | [用tcpdump、wireShark分析sftp连接时readtimeout](<../blog/4.系统网络与安全/4.文件传输/6.用tcpdump、wireShark分析sftp连接时readtimeout.md>) | 合并 | M39 | `blog/4.系统网络与安全/4.文件传输/SFTP连接异常与抓包分析.md` |
-| [MQ积压2亿了](<../blog/3.数据库与分布式/4.消息队列/7.MQ积压2亿了.md>) | 合并 | M06 | `blog/3.数据库与分布式/4.消息队列/MQ积压与消费速率异常排查.md` |
-| [MQ消费出现陡增和断崖](<../blog/3.数据库与分布式/4.消息队列/8.MQ消费出现陡增和断崖.md>) | 合并 | M06 | `blog/3.数据库与分布式/4.消息队列/MQ积压与消费速率异常排查.md` |
+| [MQ积压2亿了](<../blog/3.数据库与分布式/4.消息队列/1.消息队列消费：顺序保障、积压与位点异常.md#backlog-case>) | 合并 | M06 | `blog/3.数据库与分布式/4.消息队列/MQ积压与消费速率异常排查.md` |
+| [MQ消费出现陡增和断崖](<../blog/3.数据库与分布式/4.消息队列/1.消息队列消费：顺序保障、积压与位点异常.md#offset-case>) | 合并 | M06 | `blog/3.数据库与分布式/4.消息队列/MQ积压与消费速率异常排查.md` |
 | [抓包分析http请求超时](<../blog/2.框架与组件/4.HttpClient/2.HttpClient超时配置与故障排查.md#network-timeout-case>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/抓包分析http请求超时.md` |
 | [CPU飚高排查](<../blog/1.编程与算法/3.JVM/10.CPU飙高排查：从GC线程到日志冲突.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/CPU飚高排查.md` |
 | [commons-io依赖冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#commons-io-case>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
@@ -829,20 +829,20 @@ blog/
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
 | [时区与时间：Mysql，JDBC，JVM](<../blog/1.编程与算法/4.数值与时间/1.时间与时区：JVM、JDBC与MySQL.md#jdbc-mysql-time>) | 合并 | M20 | `blog/1.编程与算法/4.数值与时间/时间与时区：JVM、JDBC与MySQL.md` |
-| [MySql和B+树](<../blog/3.数据库与分布式/1.MySQL/2.MySql和B+树.md>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/MySql和B+树.md` |
-| [Mysql_InnoDB锁](<../blog/3.数据库与分布式/1.MySQL/3.Mysql_InnoDB锁.md>) | 合并 | M24 | `blog/3.数据库与分布式/1.MySQL/InnoDB锁与死锁分析.md` |
-| [Mysql事务及其隔离级别](<../blog/3.数据库与分布式/1.MySQL/4.Mysql事务及其隔离级别.md>) | 合并 | M23 | `blog/3.数据库与分布式/1.MySQL/MySQL事务隔离与MVCC.md` |
-| [MVCC的InnoDB实现](<../blog/3.数据库与分布式/1.MySQL/5.MVCC的InnoDB实现.md>) | 合并 | M23 | `blog/3.数据库与分布式/1.MySQL/MySQL事务隔离与MVCC.md` |
-| [explain](<../blog/3.数据库与分布式/1.MySQL/6.explain.md>) | 合并 | M21 | `blog/3.数据库与分布式/1.MySQL/MySQL执行计划与索引优化.md` |
-| [Mysql优化](<../blog/3.数据库与分布式/1.MySQL/7.Mysql优化.md>) | 合并 | M21 | `blog/3.数据库与分布式/1.MySQL/MySQL执行计划与索引优化.md` |
-| [InnoDb死锁分析](<../blog/3.数据库与分布式/1.MySQL/8.InnoDb死锁分析.md>) | 合并 | M24 | `blog/3.数据库与分布式/1.MySQL/InnoDB锁与死锁分析.md` |
-| [MySQL_Workbench常用操作](<../blog/3.数据库与分布式/1.MySQL/9.MySQL_Workbench常用操作.md>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/MySQL_Workbench常用操作.md` |
-| [left_join时on后多条件AND](<../blog/3.数据库与分布式/1.MySQL/10.left_join时on后多条件AND.md>) | 合并 | M22 | `blog/3.数据库与分布式/1.MySQL/SQL语义陷阱：LEFT JOIN与NULL.md` |
-| [Mysql索引优化](<../blog/3.数据库与分布式/1.MySQL/11.Mysql索引优化.md>) | 合并 | M21 | `blog/3.数据库与分布式/1.MySQL/MySQL执行计划与索引优化.md` |
-| [Mysql对Null的判断](<../blog/3.数据库与分布式/1.MySQL/12.Mysql对Null的判断.md>) | 合并 | M22 | `blog/3.数据库与分布式/1.MySQL/SQL语义陷阱：LEFT JOIN与NULL.md` |
+| [MySql和B+树](<../blog/3.数据库与分布式/1.MySQL/1.MySQL索引结构与B+树.md>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/MySql和B+树.md` |
+| [Mysql_InnoDB锁](<../blog/3.数据库与分布式/1.MySQL/3.InnoDB锁机制与死锁分析.md#innodb-locks>) | 合并 | M24 | `blog/3.数据库与分布式/1.MySQL/InnoDB锁与死锁分析.md` |
+| [Mysql事务及其隔离级别](<../blog/3.数据库与分布式/1.MySQL/2.MySQL事务隔离、MVCC与事务验证.md#transaction-isolation>) | 合并 | M23 | `blog/3.数据库与分布式/1.MySQL/MySQL事务隔离与MVCC.md` |
+| [MVCC的InnoDB实现](<../blog/3.数据库与分布式/1.MySQL/2.MySQL事务隔离、MVCC与事务验证.md#innodb-mvcc>) | 合并 | M23 | `blog/3.数据库与分布式/1.MySQL/MySQL事务隔离与MVCC.md` |
+| [explain](<../blog/3.数据库与分布式/1.MySQL/4.MySQL执行计划与查询优化.md#explain>) | 合并 | M21 | `blog/3.数据库与分布式/1.MySQL/MySQL执行计划与索引优化.md` |
+| [Mysql优化](<../blog/3.数据库与分布式/1.MySQL/4.MySQL执行计划与查询优化.md#query-optimization>) | 合并 | M21 | `blog/3.数据库与分布式/1.MySQL/MySQL执行计划与索引优化.md` |
+| [InnoDb死锁分析](<../blog/3.数据库与分布式/1.MySQL/3.InnoDB锁机制与死锁分析.md#deadlock-cases>) | 合并 | M24 | `blog/3.数据库与分布式/1.MySQL/InnoDB锁与死锁分析.md` |
+| [MySQL_Workbench常用操作](<../blog/3.数据库与分布式/1.MySQL/2.MySQL事务隔离、MVCC与事务验证.md#workbench-transactions>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/MySQL_Workbench常用操作.md` |
+| [left_join时on后多条件AND](<../blog/3.数据库与分布式/1.MySQL/5.SQL语义：LEFTJOIN与NULL.md#left-join-semantics>) | 合并 | M22 | `blog/3.数据库与分布式/1.MySQL/SQL语义陷阱：LEFT JOIN与NULL.md` |
+| [Mysql索引优化](<../blog/3.数据库与分布式/1.MySQL/4.MySQL执行计划与查询优化.md#index-design>) | 合并 | M21 | `blog/3.数据库与分布式/1.MySQL/MySQL执行计划与索引优化.md` |
+| [Mysql对Null的判断](<../blog/3.数据库与分布式/1.MySQL/5.SQL语义：LEFTJOIN与NULL.md#null-semantics>) | 合并 | M22 | `blog/3.数据库与分布式/1.MySQL/SQL语义陷阱：LEFT JOIN与NULL.md` |
 | [JDBC的时区调停](<../blog/1.编程与算法/4.数值与时间/1.时间与时区：JVM、JDBC与MySQL.md#timezone-case>) | 合并 | M20 | `blog/1.编程与算法/4.数值与时间/时间与时区：JVM、JDBC与MySQL.md` |
-| [分库分表](<../blog/3.数据库与分布式/1.MySQL/14.分库分表.md>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/分库分表.md` |
-| [Mysql如何保证数据不丢失](<../blog/3.数据库与分布式/1.MySQL/15.Mysql如何保证数据不丢失.md>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/Mysql如何保证数据不丢失.md` |
+| [分库分表](<../blog/3.数据库与分布式/1.MySQL/6.分库分表：拆分策略与适用场景.md>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/分库分表.md` |
+| [Mysql如何保证数据不丢失](<../blog/3.数据库与分布式/1.MySQL/7.MySQL日志、提交与数据可靠性.md>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/Mysql如何保证数据不丢失.md` |
 
 ### 原目录：5.Git
 
@@ -880,24 +880,24 @@ blog/
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [分布式网络及共识协议](<../blog/3.数据库与分布式/5.分布式原理/1.分布式网络及共识协议.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/分布式网络及共识协议.md` |
-| [常见分布式中间件的共识协议](<../blog/3.数据库与分布式/5.分布式原理/2.常见分布式中间件的共识协议.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/常见分布式中间件的共识协议.md` |
-| [落盘机制](<../blog/3.数据库与分布式/5.分布式原理/3.落盘机制.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/落盘机制.md` |
-| [ES索引分片数设置原则](<../blog/3.数据库与分布式/3.Elasticsearch/1.ES索引分片数设置原则.md>) | 合并 | M25 | `blog/3.数据库与分布式/3.Elasticsearch/Elasticsearch分片、副本与容量规划.md` |
-| [ES倒排索引](<../blog/3.数据库与分布式/3.Elasticsearch/2.ES倒排索引.md>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES倒排索引.md` |
-| [ES的乐观锁](<../blog/3.数据库与分布式/3.Elasticsearch/3.ES的乐观锁.md>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES的乐观锁.md` |
-| [ES分片和副本](<../blog/3.数据库与分布式/3.Elasticsearch/4.ES分片和副本.md>) | 合并 | M25 | `blog/3.数据库与分布式/3.Elasticsearch/Elasticsearch分片、副本与容量规划.md` |
-| [ES脑裂问题](<../blog/3.数据库与分布式/3.Elasticsearch/5.ES脑裂问题.md>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES脑裂问题.md` |
-| [ES分页](<../blog/3.数据库与分布式/3.Elasticsearch/6.ES分页.md>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES分页.md` |
-| [ES_CPU飚高](<../blog/3.数据库与分布式/3.Elasticsearch/7.ES_CPU飚高.md>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES_CPU飚高.md` |
-| [索引备份实践](<../blog/3.数据库与分布式/3.Elasticsearch/8.索引备份实践.md>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/索引备份实践.md` |
-| [ES磁盘不足拒绝写](<../blog/3.数据库与分布式/3.Elasticsearch/9.ES磁盘不足拒绝写.md>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES磁盘不足拒绝写.md` |
-| [Consistent_Hashing_and_Random_Trees翻译](<../blog/3.数据库与分布式/5.分布式原理/0.Consistent_Hashing_and_Random_Trees翻译.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/Consistent_Hashing_and_Random_Trees翻译.md` |
-| [一致性hash](<../blog/3.数据库与分布式/5.分布式原理/1.一致性hash.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/一致性hash.md` |
-| [缓存常见问题](<../blog/3.数据库与分布式/2.Redis/2.缓存常见问题.md>) | 保留 | — | `blog/3.数据库与分布式/2.Redis/缓存常见问题.md` |
-| [Redis总结](<../blog/3.数据库与分布式/2.Redis/3.Redis总结.md>) | 保留 | — | `blog/3.数据库与分布式/2.Redis/Redis总结.md` |
-| [Zookeeper概念](<../blog/3.数据库与分布式/5.分布式原理/1.Zookeeper概念.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/Zookeeper概念.md` |
-| [顺序消费](<../blog/3.数据库与分布式/4.消息队列/1.顺序消费.md>) | 保留 | — | `blog/3.数据库与分布式/4.消息队列/顺序消费.md` |
+| [分布式网络及共识协议](<../blog/3.数据库与分布式/5.分布式原理/1.分布式网络与共识基础.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/分布式网络及共识协议.md` |
+| [常见分布式中间件的共识协议](<../blog/3.数据库与分布式/5.分布式原理/2.分布式中间件的一致性、复制与持久化.md#replication-consistency>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/常见分布式中间件的共识协议.md` |
+| [落盘机制](<../blog/3.数据库与分布式/5.分布式原理/2.分布式中间件的一致性、复制与持久化.md#storage-durability>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/落盘机制.md` |
+| [ES索引分片数设置原则](<../blog/3.数据库与分布式/3.Elasticsearch/1.Elasticsearch分片、副本与容量规划.md#es-capacity>) | 合并 | M25 | `blog/3.数据库与分布式/3.Elasticsearch/Elasticsearch分片、副本与容量规划.md` |
+| [ES倒排索引](<../blog/3.数据库与分布式/3.Elasticsearch/2.Elasticsearch检索与更新：倒排索引、分页与并发控制.md#inverted-index>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES倒排索引.md` |
+| [ES的乐观锁](<../blog/3.数据库与分布式/3.Elasticsearch/2.Elasticsearch检索与更新：倒排索引、分页与并发控制.md#es-concurrency>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES的乐观锁.md` |
+| [ES分片和副本](<../blog/3.数据库与分布式/3.Elasticsearch/1.Elasticsearch分片、副本与容量规划.md#es-shards>) | 合并 | M25 | `blog/3.数据库与分布式/3.Elasticsearch/Elasticsearch分片、副本与容量规划.md` |
+| [ES脑裂问题](<../blog/3.数据库与分布式/3.Elasticsearch/3.Elasticsearch主节点选举与脑裂.md>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES脑裂问题.md` |
+| [ES分页](<../blog/3.数据库与分布式/3.Elasticsearch/2.Elasticsearch检索与更新：倒排索引、分页与并发控制.md#es-pagination>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES分页.md` |
+| [ES_CPU飚高](<../blog/3.数据库与分布式/3.Elasticsearch/4.Elasticsearch运行异常排查：CPU与磁盘.md#es-cpu-cases>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES_CPU飚高.md` |
+| [索引备份实践](<../blog/3.数据库与分布式/3.Elasticsearch/5.Elasticsearch索引迁移与备份实践.md>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/索引备份实践.md` |
+| [ES磁盘不足拒绝写](<../blog/3.数据库与分布式/3.Elasticsearch/4.Elasticsearch运行异常排查：CPU与磁盘.md#es-disk-case>) | 保留 | — | `blog/3.数据库与分布式/3.Elasticsearch/ES磁盘不足拒绝写.md` |
+| [Consistent_Hashing_and_Random_Trees翻译](<../blog/3.数据库与分布式/5.分布式原理/4.一致性Hash与随机树：论文节选译文.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/Consistent_Hashing_and_Random_Trees翻译.md` |
+| [一致性hash](<../blog/3.数据库与分布式/5.分布式原理/3.一致性Hash与Dynamo实践.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/一致性hash.md` |
+| [缓存常见问题](<../blog/3.数据库与分布式/2.Redis/1.Redis原理与缓存实践.md#cache-consistency>) | 保留 | — | `blog/3.数据库与分布式/2.Redis/缓存常见问题.md` |
+| [Redis总结](<../blog/3.数据库与分布式/2.Redis/1.Redis原理与缓存实践.md#redis-mechanisms>) | 保留 | — | `blog/3.数据库与分布式/2.Redis/Redis总结.md` |
+| [Zookeeper概念](<../blog/3.数据库与分布式/5.分布式原理/5.ZooKeeper协调机制与应用.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/Zookeeper概念.md` |
+| [顺序消费](<../blog/3.数据库与分布式/4.消息队列/1.消息队列消费：顺序保障、积压与位点异常.md#message-order>) | 保留 | — | `blog/3.数据库与分布式/4.消息队列/顺序消费.md` |
 | [数据密集型系统设计](<../blog/8.读书笔记/6.数据密集型系统设计.md>) | 转阅读资料 | — | `docs/reading-resources/数据密集型系统设计.md` |
 
 ### 原目录：8.代码架构
