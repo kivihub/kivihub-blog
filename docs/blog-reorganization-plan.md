@@ -20,7 +20,7 @@
 
 ## 当前目录（已调整）
 
-已采用两层编号目录，兼容现有README遍历和Hexo分类工具。目录调整阶段保留了261篇独立文章；随后编程与算法按确认方案由50篇整理为33篇。该模块当前方案见[编程与算法调整记录](programming-article-reorganization.md)，框架与组件当前方案见[框架与组件调整记录](framework-article-reorganization.md)。数据库与分布式当前方案见[数据库与分布式调整记录](database-article-reorganization.md)。系统网络与安全已由29篇整理为16篇，当前方案见[系统网络与安全调整记录](system-article-reorganization.md)。架构与工程实践已由32篇整理为15篇，当前方案见[架构与工程实践调整记录](architecture-article-reorganization.md)。下文全站合并清单保留为初版规划快照。
+已采用两层编号目录，兼容现有README遍历和Hexo分类工具。目录调整阶段保留了261篇独立文章；随后编程与算法按确认方案由50篇整理为33篇。该模块当前方案见[编程与算法调整记录](programming-article-reorganization.md)，框架与组件当前方案见[框架与组件调整记录](framework-article-reorganization.md)。数据库与分布式当前方案见[数据库与分布式调整记录](database-article-reorganization.md)。系统网络与安全已由29篇整理为16篇，当前方案见[系统网络与安全调整记录](system-article-reorganization.md)。架构与工程实践已由32篇整理为15篇，当前方案见[架构与工程实践调整记录](architecture-article-reorganization.md)。研发工具已由45篇整理为25篇，当前方案见[研发工具调整记录](tools-article-reorganization.md)。下文全站合并清单保留为初版规划快照。
 
 ```text
 blog/
@@ -331,9 +331,9 @@ blog/
 
 来源：
 
-- [Maven仓库类型](<../blog/6.研发工具/2.Maven/4.Maven仓库类型.md>)
-- [Maven仓库更新策略](<../blog/6.研发工具/2.Maven/5.Maven仓库更新策略.md>)
-- [打包后-JAR包名为时间戳orSNAPSHOT](<../blog/6.研发工具/2.Maven/10.打包后-JAR包名为时间戳orSNAPSHOT.md>)
+- [Maven仓库类型](<../blog/6.研发工具/2.Maven/1.Maven仓库：下载、更新与发布.md#source-29-1>)
+- [Maven仓库更新策略](<../blog/6.研发工具/2.Maven/1.Maven仓库：下载、更新与发布.md#source-33-1>)
+- [打包后-JAR包名为时间戳orSNAPSHOT](<../blog/6.研发工具/2.Maven/5.Maven构件打包：classifier、Assembly与SNAPSHOT命名.md#source-5-1>)
 
 章节顺序：仓库类型与查找 → SNAPSHOT和Release → 更新策略 → 时间戳命名 → 验证命令。
 
@@ -343,10 +343,10 @@ blog/
 
 来源：
 
-- [DependencyManagment作用](<../blog/6.研发工具/2.Maven/6.DependencyManagment作用.md>)
-- [Maven依赖协调原则及依赖顺序的影响](<../blog/6.研发工具/2.Maven/9.Maven依赖协调原则及依赖顺序的影响.md>)
-- [mvn_dependency_tree和assembly不一致](<../blog/6.研发工具/2.Maven/2.mvn_dependency_tree和assembly不一致.md>)
-- [Maven间接依赖未下载](<../blog/6.研发工具/2.Maven/13.Maven间接依赖未下载.md>)
+- [DependencyManagment作用](<../blog/6.研发工具/2.Maven/2.Maven依赖管理：版本调停与缺失依赖排查.md#source-35-1>)
+- [Maven依赖协调原则及依赖顺序的影响](<../blog/6.研发工具/2.Maven/2.Maven依赖管理：版本调停与缺失依赖排查.md#source-43-1>)
+- [mvn_dependency_tree和assembly不一致](<../blog/6.研发工具/2.Maven/5.Maven构件打包：classifier、Assembly与SNAPSHOT命名.md#source-22-1>)
+- [Maven间接依赖未下载](<../blog/6.研发工具/2.Maven/2.Maven依赖管理：版本调停与缺失依赖排查.md#source-12-1>)
 
 章节顺序：dependencyManagement边界 → 依赖调停 → dependency tree与打包结果 → 缺失依赖案例 → 定位清单；链接到类冲突专题。
 
@@ -356,9 +356,9 @@ blog/
 
 来源：
 
-- [Maven并行参数加快编译](<../blog/6.研发工具/2.Maven/17.Maven并行参数加快编译.md>)
-- [Maven如何处理循环依赖](<../blog/6.研发工具/2.Maven/18.Maven如何处理循环依赖.md>)
-- [Maven查看模块依赖图](<../blog/6.研发工具/2.Maven/19.Maven查看模块依赖图.md>)
+- [Maven并行参数加快编译](<../blog/6.研发工具/2.Maven/6.Maven构建操作：命令、并行与模块依赖图.md#source-17-1>)
+- [Maven如何处理循环依赖](<../blog/6.研发工具/2.Maven/6.Maven构建操作：命令、并行与模块依赖图.md#source-18-1>)
+- [Maven查看模块依赖图](<../blog/6.研发工具/2.Maven/6.Maven构建操作：命令、并行与模块依赖图.md#source-19-1>)
 
 章节顺序：模块依赖图 → 构建顺序与循环依赖 → 并行构建 → 测量与适用条件。
 
@@ -368,8 +368,8 @@ blog/
 
 来源：
 
-- [Maven源码-模块说明](<../blog/6.研发工具/2.Maven/13.Maven源码-模块说明.md>)
-- [Maven源码-调试方法](<../blog/6.研发工具/2.Maven/14.Maven源码-调试方法.md>)
+- [Maven源码-模块说明](<../blog/6.研发工具/2.Maven/4.Maven执行流程：源码模块、生命周期与Mojo.md#source-11-1>)
+- [Maven源码-调试方法](<../blog/6.研发工具/2.Maven/4.Maven执行流程：源码模块、生命周期与Mojo.md#source-14-1>)
 
 章节顺序：源码版本 → 模块结构 → 调试入口 → 断点路径 → 主流程和依赖解析文章的阅读顺序。
 
@@ -447,8 +447,8 @@ blog/
 
 来源：
 
-- [Git基础操作之撤销操作](<../blog/6.研发工具/1.Git/6.Git基础操作之撤销操作.md>)
-- [检出文件夹时注意事项](<../blog/6.研发工具/1.Git/12.检出文件夹时注意事项.md>)
+- [Git基础操作之撤销操作](<../blog/6.研发工具/1.Git/7.Git撤销与历史恢复：reset、revert和reflog.md#source-36-1>)
+- [检出文件夹时注意事项](<../blog/6.研发工具/1.Git/7.Git撤销与历史恢复：reset、revert和reflog.md#source-10-1>)
 
 章节顺序：按撤销对象分类 → amend/reset/revert与文件恢复 → 目录恢复的残留文件案例 → 场景选择表。
 
@@ -458,8 +458,8 @@ blog/
 
 来源：
 
-- [手动合并分支的技巧](<../blog/6.研发工具/1.Git/11.手动合并分支的技巧.md>)
-- [合并两个仓库](<../blog/6.研发工具/1.Git/13.合并两个仓库.md>)
+- [手动合并分支的技巧](<../blog/6.研发工具/1.Git/11.Git仓库迁移与手动整合.md#source-8-1>)
+- [合并两个仓库](<../blog/6.研发工具/1.Git/11.Git仓库迁移与手动整合.md#source-13-1>)
 
 章节顺序：选择普通合并或手动迁移 → 公共祖先和差异定位 → 手动合并 → 保留历史的仓库合并 → 验证步骤。
 
@@ -604,8 +604,8 @@ blog/
 
 来源：
 
-- [sshuttle使用](<../blog/6.研发工具/4.远程访问/6.sshuttle使用.md>)
-- [FTP和sshuttle的故事](<../blog/6.研发工具/4.远程访问/2.FTP和sshuttle的故事.md>)
+- [sshuttle使用](<../blog/6.研发工具/4.远程访问/1.SSH与代理访问：sshuttle、HTTP代理与FTP排查.md#source-37-1>)
+- [FTP和sshuttle的故事](<../blog/6.研发工具/4.远程访问/1.SSH与代理访问：sshuttle、HTTP代理与FTP排查.md#source-20-1>)
 
 章节顺序：使用场景 → 配置 → FTP工作方式与代理边界 → 案例验证；openfortivpn和通用请求代理继续独立。
 
@@ -703,7 +703,7 @@ blog/
 | [日志先行，Debug其次](<../blog/5.架构与工程实践/6.问题排查方法/3.异常证据排查：日志、返回值与完整调用链.md#invisible-character-case>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
 | [对Http响应码“302”的误判](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#redirect-case>) | 合并 | M38 | `blog/4.系统网络与安全/2.HTTP与网络/DNS解析与HTTP重定向.md` |
 | [原来是IDE和Rest版本不同步](<../blog/5.架构与工程实践/3.依赖与版本/1.模块版本与发布兼容：依赖约束、分支模型与客户端协同.md#client-server-compatibility>) | 保留 | — | `blog/5.架构与工程实践/3.依赖与版本/原来是IDE和Rest版本不同步.md` |
-| [FTP和sshuttle的故事](<../blog/6.研发工具/4.远程访问/2.FTP和sshuttle的故事.md>) | 合并 | M40 | `blog/6.研发工具/4.远程访问/sshuttle使用与FTP代理边界.md` |
+| [FTP和sshuttle的故事](<../blog/6.研发工具/4.远程访问/1.SSH与代理访问：sshuttle、HTTP代理与FTP排查.md#source-20-1>) | 合并 | M40 | `blog/6.研发工具/4.远程访问/sshuttle使用与FTP代理边界.md` |
 | [方法返回集合的副本，避免污染](<../blog/1.编程与算法/1.Java基础/2.Map的实现与共享集合边界.md#shared-map-case>) | 合并 | M44 | `blog/1.编程与算法/1.Java基础/Map与共享集合的边界.md` |
 | [签名验证异常](<../blog/4.系统网络与安全/2.HTTP与网络/3.HTTP请求体：长度、表单编码与文件上传.md#form-encoding-case>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
 | [HttpClient未设置connectTimeout导致线程池耗尽](<../blog/2.框架与组件/4.HttpClient/2.HttpClient超时配置与故障排查.md#thread-exhaustion-case>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient未设置connectTimeout导致线程池耗尽.md` |
@@ -714,7 +714,7 @@ blog/
 | [CPU飚高排查](<../blog/1.编程与算法/3.JVM/10.CPU飙高排查：从GC线程到日志冲突.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/CPU飚高排查.md` |
 | [commons-io依赖冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#commons-io-case>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
 | [wsdl获取逻辑修改事故的复盘](<../blog/5.架构与工程实践/2.抽象与重构/3.WSDL地址选择事故：兼容性与监控职责.md#wsdl-incident>) | 保留 | — | `blog/5.架构与工程实践/2.抽象与重构/wsdl获取逻辑修改事故的复盘.md` |
-| [Maven间接依赖未下载](<../blog/6.研发工具/2.Maven/13.Maven间接依赖未下载.md>) | 合并 | M17 | `blog/6.研发工具/2.Maven/Maven依赖管理与解析问题.md` |
+| [Maven间接依赖未下载](<../blog/6.研发工具/2.Maven/2.Maven依赖管理：版本调停与缺失依赖排查.md#source-12-1>) | 合并 | M17 | `blog/6.研发工具/2.Maven/Maven依赖管理与解析问题.md` |
 | [内存飚高排查（一）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#mail-scan-case>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
 | [内存飚高排查（二）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#async-log-case>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
 | [内存飚高排查（三）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#finalizer-case>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
@@ -779,26 +779,26 @@ blog/
 | [Springboot配置文件读取顺序](<../blog/2.框架与组件/1.Spring/4.SpringBoot启动：配置读取、Import与自动配置.md#configuration-loading>) | 保留 | — | `blog/2.框架与组件/1.Spring/Springboot配置文件读取顺序.md` |
 | [扩展接口SmartInitializingSingleton](<../blog/2.框架与组件/1.Spring/1.Spring容器启动、Bean生命周期与循环依赖.md#smart-singleton>) | 保留 | — | `blog/2.框架与组件/1.Spring/扩展接口SmartInitializingSingleton.md` |
 | [Springboot自动配置](<../blog/2.框架与组件/1.Spring/4.SpringBoot启动：配置读取、Import与自动配置.md#auto-configuration>) | 合并 | M15 | `blog/2.框架与组件/1.Spring/Spring Boot自动配置与Import机制.md` |
-| [mvn_clean_deploy出错](<../blog/6.研发工具/2.Maven/1.mvn_clean_deploy出错.md>) | 保留 | — | `blog/6.研发工具/2.Maven/mvn_clean_deploy出错.md` |
-| [mvn_dependency_tree和assembly不一致](<../blog/6.研发工具/2.Maven/2.mvn_dependency_tree和assembly不一致.md>) | 合并 | M17 | `blog/6.研发工具/2.Maven/Maven依赖管理与解析问题.md` |
-| [maven插件的依赖的查找顺序](<../blog/6.研发工具/2.Maven/3.maven插件的依赖的查找顺序.md>) | 保留 | — | `blog/6.研发工具/2.Maven/maven插件的依赖的查找顺序.md` |
-| [Maven仓库类型](<../blog/6.研发工具/2.Maven/4.Maven仓库类型.md>) | 合并 | M16 | `blog/6.研发工具/2.Maven/Maven仓库与版本更新机制.md` |
-| [Maven仓库更新策略](<../blog/6.研发工具/2.Maven/5.Maven仓库更新策略.md>) | 合并 | M16 | `blog/6.研发工具/2.Maven/Maven仓库与版本更新机制.md` |
-| [DependencyManagment作用](<../blog/6.研发工具/2.Maven/6.DependencyManagment作用.md>) | 合并 | M17 | `blog/6.研发工具/2.Maven/Maven依赖管理与解析问题.md` |
-| [Maven属性替换](<../blog/6.研发工具/2.Maven/7.Maven属性替换.md>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven属性替换.md` |
-| [Maven常用命令](<../blog/6.研发工具/2.Maven/8.Maven常用命令.md>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven常用命令.md` |
-| [Maven依赖协调原则及依赖顺序的影响](<../blog/6.研发工具/2.Maven/9.Maven依赖协调原则及依赖顺序的影响.md>) | 合并 | M17 | `blog/6.研发工具/2.Maven/Maven依赖管理与解析问题.md` |
-| [打包后-JAR包名为时间戳orSNAPSHOT](<../blog/6.研发工具/2.Maven/10.打包后-JAR包名为时间戳orSNAPSHOT.md>) | 合并 | M16 | `blog/6.研发工具/2.Maven/Maven仓库与版本更新机制.md` |
-| [Maven生命周期和插件MOJO](<../blog/6.研发工具/2.Maven/11.Maven生命周期和插件MOJO.md>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven生命周期和插件MOJO.md` |
-| [Maven分类classifier使用](<../blog/6.研发工具/2.Maven/12.Maven分类classifier使用.md>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven分类classifier使用.md` |
-| [Maven源码-模块说明](<../blog/6.研发工具/2.Maven/13.Maven源码-模块说明.md>) | 合并 | M19 | `blog/6.研发工具/2.Maven/Maven源码阅读与调试入门.md` |
-| [Maven源码-调试方法](<../blog/6.研发工具/2.Maven/14.Maven源码-调试方法.md>) | 合并 | M19 | `blog/6.研发工具/2.Maven/Maven源码阅读与调试入门.md` |
-| [Maven源码-主流程](<../blog/6.研发工具/2.Maven/15.Maven源码-主流程.md>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven源码-主流程.md` |
-| [Maven源码-依赖解析](<../blog/6.研发工具/2.Maven/16.Maven源码-依赖解析.md>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven源码-依赖解析.md` |
-| [Maven并行参数加快编译](<../blog/6.研发工具/2.Maven/17.Maven并行参数加快编译.md>) | 合并 | M18 | `blog/6.研发工具/2.Maven/Maven多模块依赖与并行构建.md` |
-| [Maven如何处理循环依赖](<../blog/6.研发工具/2.Maven/18.Maven如何处理循环依赖.md>) | 合并 | M18 | `blog/6.研发工具/2.Maven/Maven多模块依赖与并行构建.md` |
-| [Maven查看模块依赖图](<../blog/6.研发工具/2.Maven/19.Maven查看模块依赖图.md>) | 合并 | M18 | `blog/6.研发工具/2.Maven/Maven多模块依赖与并行构建.md` |
-| [Maven3.x兼容笔记](<../blog/6.研发工具/2.Maven/20.Maven3.x兼容笔记.md>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven3.x兼容笔记.md` |
+| [mvn_clean_deploy出错](<../blog/6.研发工具/2.Maven/1.Maven仓库：下载、更新与发布.md#source-3-1>) | 保留 | — | `blog/6.研发工具/2.Maven/mvn_clean_deploy出错.md` |
+| [mvn_dependency_tree和assembly不一致](<../blog/6.研发工具/2.Maven/5.Maven构件打包：classifier、Assembly与SNAPSHOT命名.md#source-22-1>) | 合并 | M17 | `blog/6.研发工具/2.Maven/Maven依赖管理与解析问题.md` |
+| [maven插件的依赖的查找顺序](<../blog/6.研发工具/2.Maven/1.Maven仓库：下载、更新与发布.md#source-26-1>) | 保留 | — | `blog/6.研发工具/2.Maven/maven插件的依赖的查找顺序.md` |
+| [Maven仓库类型](<../blog/6.研发工具/2.Maven/1.Maven仓库：下载、更新与发布.md#source-29-1>) | 合并 | M16 | `blog/6.研发工具/2.Maven/Maven仓库与版本更新机制.md` |
+| [Maven仓库更新策略](<../blog/6.研发工具/2.Maven/1.Maven仓库：下载、更新与发布.md#source-33-1>) | 合并 | M16 | `blog/6.研发工具/2.Maven/Maven仓库与版本更新机制.md` |
+| [DependencyManagment作用](<../blog/6.研发工具/2.Maven/2.Maven依赖管理：版本调停与缺失依赖排查.md#source-35-1>) | 合并 | M17 | `blog/6.研发工具/2.Maven/Maven依赖管理与解析问题.md` |
+| [Maven属性替换](<../blog/6.研发工具/2.Maven/3.EffectivePOM与依赖解析：继承、属性和Resolver.md#source-38-1>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven属性替换.md` |
+| [Maven常用命令](<../blog/6.研发工具/2.Maven/6.Maven构建操作：命令、并行与模块依赖图.md#source-42-1>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven常用命令.md` |
+| [Maven依赖协调原则及依赖顺序的影响](<../blog/6.研发工具/2.Maven/2.Maven依赖管理：版本调停与缺失依赖排查.md#source-43-1>) | 合并 | M17 | `blog/6.研发工具/2.Maven/Maven依赖管理与解析问题.md` |
+| [打包后-JAR包名为时间戳orSNAPSHOT](<../blog/6.研发工具/2.Maven/5.Maven构件打包：classifier、Assembly与SNAPSHOT命名.md#source-5-1>) | 合并 | M16 | `blog/6.研发工具/2.Maven/Maven仓库与版本更新机制.md` |
+| [Maven生命周期和插件MOJO](<../blog/6.研发工具/2.Maven/4.Maven执行流程：源码模块、生命周期与Mojo.md#source-7-1>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven生命周期和插件MOJO.md` |
+| [Maven分类classifier使用](<../blog/6.研发工具/2.Maven/5.Maven构件打包：classifier、Assembly与SNAPSHOT命名.md#source-9-1>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven分类classifier使用.md` |
+| [Maven源码-模块说明](<../blog/6.研发工具/2.Maven/4.Maven执行流程：源码模块、生命周期与Mojo.md#source-11-1>) | 合并 | M19 | `blog/6.研发工具/2.Maven/Maven源码阅读与调试入门.md` |
+| [Maven源码-调试方法](<../blog/6.研发工具/2.Maven/4.Maven执行流程：源码模块、生命周期与Mojo.md#source-14-1>) | 合并 | M19 | `blog/6.研发工具/2.Maven/Maven源码阅读与调试入门.md` |
+| [Maven源码-主流程](<../blog/6.研发工具/2.Maven/4.Maven执行流程：源码模块、生命周期与Mojo.md#source-15-1>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven源码-主流程.md` |
+| [Maven源码-依赖解析](<../blog/6.研发工具/2.Maven/3.EffectivePOM与依赖解析：继承、属性和Resolver.md#source-16-1>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven源码-依赖解析.md` |
+| [Maven并行参数加快编译](<../blog/6.研发工具/2.Maven/6.Maven构建操作：命令、并行与模块依赖图.md#source-17-1>) | 合并 | M18 | `blog/6.研发工具/2.Maven/Maven多模块依赖与并行构建.md` |
+| [Maven如何处理循环依赖](<../blog/6.研发工具/2.Maven/6.Maven构建操作：命令、并行与模块依赖图.md#source-18-1>) | 合并 | M18 | `blog/6.研发工具/2.Maven/Maven多模块依赖与并行构建.md` |
+| [Maven查看模块依赖图](<../blog/6.研发工具/2.Maven/6.Maven构建操作：命令、并行与模块依赖图.md#source-19-1>) | 合并 | M18 | `blog/6.研发工具/2.Maven/Maven多模块依赖与并行构建.md` |
+| [Maven3.x兼容笔记](<../blog/6.研发工具/2.Maven/5.Maven构件打包：classifier、Assembly与SNAPSHOT命名.md#source-24-1>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven3.x兼容笔记.md` |
 | [IO](<../blog/2.框架与组件/2.Netty/1.JavaIO模型：同步异步、阻塞非阻塞与NIO.md#java-nio>) | 合并 | M42 | `blog/2.框架与组件/2.Netty/IO模型：同步异步与阻塞非阻塞.md` |
 | [零拷贝](<../blog/2.框架与组件/2.Netty/2.零拷贝：操作系统、Java缓冲区与组件实践.md>) | 保留 | — | `blog/2.框架与组件/2.Netty/零拷贝.md` |
 | [Netty聊天室Demo](<../blog/2.框架与组件/2.Netty/5.Netty聊天室：编解码与处理器链实践.md>) | 保留 | — | `blog/2.框架与组件/2.Netty/Netty聊天室Demo.md` |
@@ -848,20 +848,20 @@ blog/
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [Git分享](<../blog/6.研发工具/1.Git/0.Git分享.md>) | 改为导读 | — | `blog/6.研发工具/1.Git/Git系列导读与分享.md` |
-| [VCS简介](<../blog/6.研发工具/1.Git/1.VCS简介.md>) | 保留 | — | `blog/6.研发工具/1.Git/VCS简介.md` |
-| [Git配置](<../blog/6.研发工具/1.Git/2.Git配置.md>) | 保留 | — | `blog/6.研发工具/1.Git/Git配置.md` |
-| [Git内部原理](<../blog/6.研发工具/1.Git/3.Git内部原理.md>) | 保留 | — | `blog/6.研发工具/1.Git/Git内部原理.md` |
-| [Git标签和分支](<../blog/6.研发工具/1.Git/4.Git标签和分支.md>) | 保留 | — | `blog/6.研发工具/1.Git/Git标签和分支.md` |
-| [Git基础操作之正常提交](<../blog/6.研发工具/1.Git/5.Git基础操作之正常提交.md>) | 保留 | — | `blog/6.研发工具/1.Git/Git基础操作之正常提交.md` |
-| [Git基础操作之撤销操作](<../blog/6.研发工具/1.Git/6.Git基础操作之撤销操作.md>) | 合并 | M26 | `blog/6.研发工具/1.Git/Git撤销与恢复操作.md` |
-| [git工作流](<../blog/6.研发工具/1.Git/7.git工作流.md>) | 保留 | — | `blog/6.研发工具/1.Git/git工作流.md` |
-| [Git补充内容](<../blog/6.研发工具/1.Git/8.Git补充内容.md>) | 保留 | — | `blog/6.研发工具/1.Git/Git补充内容.md` |
-| [常见问题](<../blog/6.研发工具/1.Git/9.常见问题.md>) | 保留 | — | `blog/6.研发工具/1.Git/常见问题.md` |
-| [查看文件变更](<../blog/6.研发工具/1.Git/10.查看文件变更.md>) | 保留 | — | `blog/6.研发工具/1.Git/查看文件变更.md` |
-| [手动合并分支的技巧](<../blog/6.研发工具/1.Git/11.手动合并分支的技巧.md>) | 合并 | M27 | `blog/6.研发工具/1.Git/Git分支合并与仓库迁移.md` |
-| [检出文件夹时注意事项](<../blog/6.研发工具/1.Git/12.检出文件夹时注意事项.md>) | 合并 | M26 | `blog/6.研发工具/1.Git/Git撤销与恢复操作.md` |
-| [合并两个仓库](<../blog/6.研发工具/1.Git/13.合并两个仓库.md>) | 合并 | M27 | `blog/6.研发工具/1.Git/Git分支合并与仓库迁移.md` |
+| [Git分享](<../blog/6.研发工具/1.Git/1.版本控制与Git快照模型.md#source-1-1>) | 改为导读 | — | `blog/6.研发工具/1.Git/Git系列导读与分享.md` |
+| [VCS简介](<../blog/6.研发工具/1.Git/1.版本控制与Git快照模型.md#source-2-1>) | 保留 | — | `blog/6.研发工具/1.Git/VCS简介.md` |
+| [Git配置](<../blog/6.研发工具/1.Git/2.Git配置与远程协作：忽略规则、认证与refspec.md#source-21-1>) | 保留 | — | `blog/6.研发工具/1.Git/Git配置.md` |
+| [Git内部原理](<../blog/6.研发工具/1.Git/4.Git暂存区与仓库结构：index和底层命令.md#source-25-1>) | 保留 | — | `blog/6.研发工具/1.Git/Git内部原理.md` |
+| [Git标签和分支](<../blog/6.研发工具/1.Git/5.Git对象与引用：内容寻址、提交图和标签.md#source-28-1>) | 保留 | — | `blog/6.研发工具/1.Git/Git标签和分支.md` |
+| [Git基础操作之正常提交](<../blog/6.研发工具/1.Git/3.Git日常提交与差异查看.md#source-32-1>) | 保留 | — | `blog/6.研发工具/1.Git/Git基础操作之正常提交.md` |
+| [Git基础操作之撤销操作](<../blog/6.研发工具/1.Git/7.Git撤销与历史恢复：reset、revert和reflog.md#source-36-1>) | 合并 | M26 | `blog/6.研发工具/1.Git/Git撤销与恢复操作.md` |
+| [git工作流](<../blog/6.研发工具/1.Git/9.Git工作流与提交规范.md#source-39-1>) | 保留 | — | `blog/6.研发工具/1.Git/git工作流.md` |
+| [Git补充内容](<../blog/6.研发工具/1.Git/7.Git撤销与历史恢复：reset、revert和reflog.md#source-41-1>) | 保留 | — | `blog/6.研发工具/1.Git/Git补充内容.md` |
+| [常见问题](<../blog/6.研发工具/1.Git/2.Git配置与远程协作：忽略规则、认证与refspec.md#source-44-1>) | 保留 | — | `blog/6.研发工具/1.Git/常见问题.md` |
+| [查看文件变更](<../blog/6.研发工具/1.Git/10.Git历史排查与仓库维护.md#source-6-1>) | 保留 | — | `blog/6.研发工具/1.Git/查看文件变更.md` |
+| [手动合并分支的技巧](<../blog/6.研发工具/1.Git/11.Git仓库迁移与手动整合.md#source-8-1>) | 合并 | M27 | `blog/6.研发工具/1.Git/Git分支合并与仓库迁移.md` |
+| [检出文件夹时注意事项](<../blog/6.研发工具/1.Git/7.Git撤销与历史恢复：reset、revert和reflog.md#source-10-1>) | 合并 | M26 | `blog/6.研发工具/1.Git/Git撤销与恢复操作.md` |
+| [合并两个仓库](<../blog/6.研发工具/1.Git/11.Git仓库迁移与手动整合.md#source-13-1>) | 合并 | M27 | `blog/6.研发工具/1.Git/Git分支合并与仓库迁移.md` |
 
 ### 原目录：6.Linux
 
@@ -871,7 +871,7 @@ blog/
 | [Debian包管理](<../blog/4.系统网络与安全/1.Linux/2.Debian包管理与仓库签名验证.md#debian-packages>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/Debian包管理.md` |
 | [同步异步和阻塞非阻塞](<../blog/2.框架与组件/2.Netty/1.JavaIO模型：同步异步、阻塞非阻塞与NIO.md#io-dimensions>) | 合并 | M42 | `blog/2.框架与组件/2.Netty/IO模型：同步异步与阻塞非阻塞.md` |
 | [User_vs_Kernel](<../blog/4.系统网络与安全/1.Linux/1.Linux进程与资源排查：线程、CPU负载与OOM.md#threads-and-modes>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/User_vs_Kernel.md` |
-| [Vim笔记](<../blog/6.研发工具/3.开发环境/5.Vim笔记.md>) | 保留 | — | `blog/6.研发工具/3.开发环境/Vim笔记.md` |
+| [Vim笔记](<../blog/6.研发工具/3.开发环境/5.Vim编辑：导航、寄存器、窗口与撤销树.md#source-34-1>) | 保留 | — | `blog/6.研发工具/3.开发环境/Vim笔记.md` |
 | [OOM_Killer](<../blog/4.系统网络与安全/1.Linux/1.Linux进程与资源排查：线程、CPU负载与OOM.md#oom-killer>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/OOM_Killer.md` |
 | [进程运行信息](<../blog/4.系统网络与安全/1.Linux/1.Linux进程与资源排查：线程、CPU负载与OOM.md#process-information>) | 合并 | M41 | `blog/4.系统网络与安全/1.Linux/Linux CPU负载与进程信息.md` |
 | [shell脚本编写](<../blog/4.系统网络与安全/1.Linux/3.Bash脚本：参数、文本处理与错误判断.md#bash-scripting>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/shell脚本编写.md` |
@@ -923,12 +923,12 @@ blog/
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [日常使用-Ubuntu](<../blog/6.研发工具/3.开发环境/1.日常使用-Ubuntu.md>) | 保留 | — | `blog/6.研发工具/3.开发环境/日常使用-Ubuntu.md` |
-| [日常使用-Mac](<../blog/6.研发工具/3.开发环境/2.日常使用-Mac.md>) | 保留 | — | `blog/6.研发工具/3.开发环境/日常使用-Mac.md` |
-| [日常使用-JetbrainsIDE](<../blog/6.研发工具/3.开发环境/3.日常使用-JetbrainsIDE.md>) | 保留 | — | `blog/6.研发工具/3.开发环境/日常使用-JetbrainsIDE.md` |
-| [日常使用-Chrome](<../blog/6.研发工具/3.开发环境/4.日常使用-Chrome.md>) | 保留 | — | `blog/6.研发工具/3.开发环境/日常使用-Chrome.md` |
-| [sshuttle使用](<../blog/6.研发工具/4.远程访问/6.sshuttle使用.md>) | 合并 | M40 | `blog/6.研发工具/4.远程访问/sshuttle使用与FTP代理边界.md` |
-| [openfortivpn使用](<../blog/6.研发工具/4.远程访问/7.openfortivpn使用.md>) | 保留 | — | `blog/6.研发工具/4.远程访问/openfortivpn使用.md` |
+| [日常使用-Ubuntu](<../blog/6.研发工具/3.开发环境/1.Ubuntu开发环境：软件、桌面与常见问题.md#source-4-1>) | 保留 | — | `blog/6.研发工具/3.开发环境/日常使用-Ubuntu.md` |
+| [日常使用-Mac](<../blog/6.研发工具/3.开发环境/2.macOS开发环境：终端、键盘与工具配置.md#source-23-1>) | 保留 | — | `blog/6.研发工具/3.开发环境/日常使用-Mac.md` |
+| [日常使用-JetbrainsIDE](<../blog/6.研发工具/3.开发环境/3.JetBrainsIDE：插件、项目配置与排查.md#source-27-1>) | 保留 | — | `blog/6.研发工具/3.开发环境/日常使用-JetbrainsIDE.md` |
+| [日常使用-Chrome](<../blog/6.研发工具/3.开发环境/4.Chrome使用：扩展、开发工具与脚本冲突.md#source-30-1>) | 保留 | — | `blog/6.研发工具/3.开发环境/日常使用-Chrome.md` |
+| [sshuttle使用](<../blog/6.研发工具/4.远程访问/1.SSH与代理访问：sshuttle、HTTP代理与FTP排查.md#source-37-1>) | 合并 | M40 | `blog/6.研发工具/4.远程访问/sshuttle使用与FTP代理边界.md` |
+| [openfortivpn使用](<../blog/6.研发工具/4.远程访问/2.openfortivpn连接与配置.md#source-40-1>) | 保留 | — | `blog/6.研发工具/4.远程访问/openfortivpn使用.md` |
 
 ### 原目录：11.网络
 
@@ -937,12 +937,12 @@ blog/
 | [网络上行和下行](<../blog/4.系统网络与安全/2.HTTP与网络/1.网络流量方向与四层、七层负载均衡.md#traffic-directions>) | 保留 | — | `blog/4.系统网络与安全/2.HTTP与网络/网络上行和下行.md` |
 | [负载均衡4层和7层区别](<../blog/4.系统网络与安全/2.HTTP与网络/1.网络流量方向与四层、七层负载均衡.md#load-balancing>) | 保留 | — | `blog/4.系统网络与安全/2.HTTP与网络/负载均衡4层和7层区别.md` |
 | [session_cookie_token](<../blog/4.系统网络与安全/6.Web安全/1.浏览器同源与身份状态：Cookie、Session、Token与跨域.md#identity-state>) | 保留 | — | `blog/4.系统网络与安全/6.Web安全/session_cookie_token.md` |
-| [笔记本通过网线分享网络给台式机](<../blog/6.研发工具/4.远程访问/4.笔记本通过网线分享网络给台式机.md>) | 保留 | — | `blog/6.研发工具/4.远程访问/笔记本通过网线分享网络给台式机.md` |
+| [笔记本通过网线分享网络给台式机](<../blog/6.研发工具/4.远程访问/3.Windows向Ubuntu共享网络：配置与故障恢复.md#source-31-1>) | 保留 | — | `blog/6.研发工具/4.远程访问/笔记本通过网线分享网络给台式机.md` |
 | [DNS和URL重定向](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#dns-and-redirect>) | 合并 | M38 | `blog/4.系统网络与安全/2.HTTP与网络/DNS解析与HTTP重定向.md` |
 | [URI格式](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#uri-format>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
 | [Http_trailing_slashes](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#trailing-slash>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
 | [Http_Content-Length](<../blog/4.系统网络与安全/2.HTTP与网络/3.HTTP请求体：长度、表单编码与文件上传.md#content-length>) | 合并 | M37 | `blog/4.系统网络与安全/2.HTTP与网络/HTTP请求体与消息边界.md` |
-| [请求代理配置](<../blog/6.研发工具/4.远程访问/9.请求代理配置.md>) | 保留 | — | `blog/6.研发工具/4.远程访问/请求代理配置.md` |
+| [请求代理配置](<../blog/6.研发工具/4.远程访问/1.SSH与代理访问：sshuttle、HTTP代理与FTP排查.md#source-45-1>) | 保留 | — | `blog/6.研发工具/4.远程访问/请求代理配置.md` |
 
 ### 原目录：12.工程实践
 
