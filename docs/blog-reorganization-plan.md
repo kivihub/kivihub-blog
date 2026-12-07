@@ -20,7 +20,7 @@
 
 ## 当前目录（已调整）
 
-已采用两层编号目录，兼容现有README遍历和Hexo分类工具。目录调整阶段保留了261篇独立文章；随后编程与算法按确认方案由50篇整理为33篇。该模块当前方案见[编程与算法调整记录](programming-article-reorganization.md)，框架与组件当前方案见[框架与组件调整记录](framework-article-reorganization.md)。数据库与分布式当前方案见[数据库与分布式调整记录](database-article-reorganization.md)。下文全站合并清单保留为初版规划快照。
+已采用两层编号目录，兼容现有README遍历和Hexo分类工具。目录调整阶段保留了261篇独立文章；随后编程与算法按确认方案由50篇整理为33篇。该模块当前方案见[编程与算法调整记录](programming-article-reorganization.md)，框架与组件当前方案见[框架与组件调整记录](framework-article-reorganization.md)。数据库与分布式当前方案见[数据库与分布式调整记录](database-article-reorganization.md)。系统网络与安全已由29篇整理为16篇，当前方案见[系统网络与安全调整记录](system-article-reorganization.md)。下文全站合并清单保留为初版规划快照。
 
 ```text
 blog/
@@ -537,8 +537,8 @@ blog/
 
 来源：
 
-- [CA认证的证书为什么还需要手动导入？](<../blog/4.系统网络与安全/5.加密与认证/12.CA认证的证书为什么还需要手动导入？.md>)
-- [cacert证书查看和导入](<../blog/4.系统网络与安全/5.加密与认证/6.cacert证书查看和导入.md>)
+- [CA认证的证书为什么还需要手动导入？](<../blog/4.系统网络与安全/5.加密与认证/3.Java证书信任：证书链、cacerts与PKIX排查.md#certificate-chain-case>)
+- [cacert证书查看和导入](<../blog/4.系统网络与安全/5.加密与认证/3.Java证书信任：证书链、cacerts与PKIX排查.md#certificate-tools>)
 
 章节顺序：证书链与信任库 → 中间证书缺失案例 → 查看与导入 → 验证步骤 → 工具与JDK版本。
 
@@ -548,8 +548,8 @@ blog/
 
 来源：
 
-- [非对称密码的私钥包含了公钥信息](<../blog/4.系统网络与安全/5.加密与认证/3.非对称密码的私钥包含了公钥信息.md>)
-- [ssh-keygen生成PEM格式密钥](<../blog/4.系统网络与安全/5.加密与认证/5.ssh-keygen生成PEM格式密钥.md>)
+- [非对称密码的私钥包含了公钥信息](<../blog/4.系统网络与安全/5.加密与认证/1.SSH密钥：公钥推导与私钥格式兼容.md#public-key-derivation>)
+- [ssh-keygen生成PEM格式密钥](<../blog/4.系统网络与安全/5.加密与认证/1.SSH密钥：公钥推导与私钥格式兼容.md#private-key-format>)
 
 章节顺序：私钥与公钥 → 密钥容器格式 → JSch兼容案例 → 格式转换与验证；保留原有版本条件。
 
@@ -559,9 +559,9 @@ blog/
 
 来源：
 
-- [URI格式](<../blog/4.系统网络与安全/2.HTTP与网络/6.URI格式.md>)
-- [Http_trailing_slashes](<../blog/4.系统网络与安全/2.HTTP与网络/7.Http_trailing_slashes.md>)
-- [签名验证异常](<../blog/4.系统网络与安全/2.HTTP与网络/4.签名验证异常.md>)
+- [URI格式](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#uri-format>)
+- [Http_trailing_slashes](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#trailing-slash>)
+- [签名验证异常](<../blog/4.系统网络与安全/2.HTTP与网络/3.HTTP请求体：长度、表单编码与文件上传.md#form-encoding-case>)
 
 章节顺序：URI结构 → 解析错误定位 → 尾斜杠 → 表单编码与加号 → 签名源数据差异案例。
 
@@ -571,8 +571,8 @@ blog/
 
 来源：
 
-- [Http_Content-Length](<../blog/4.系统网络与安全/2.HTTP与网络/8.Http_Content-Length.md>)
-- [Http上传文件的Content-Type格式](<../blog/4.系统网络与安全/2.HTTP与网络/13.Http上传文件的Content-Type格式.md>)
+- [Http_Content-Length](<../blog/4.系统网络与安全/2.HTTP与网络/3.HTTP请求体：长度、表单编码与文件上传.md#content-length>)
+- [Http上传文件的Content-Type格式](<../blog/4.系统网络与安全/2.HTTP与网络/3.HTTP请求体：长度、表单编码与文件上传.md#multipart-case>)
 
 章节顺序：Content-Type与Content-Length各自职责 → 长度不匹配 → multipart boundary → 复现与请求验证。
 
@@ -582,8 +582,8 @@ blog/
 
 来源：
 
-- [DNS和URL重定向](<../blog/4.系统网络与安全/2.HTTP与网络/5.DNS和URL重定向.md>)
-- [对Http响应码“302”的误判](<../blog/4.系统网络与安全/2.HTTP与网络/1.对Http响应码“302”的误判.md>)
+- [DNS和URL重定向](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#dns-and-redirect>)
+- [对Http响应码“302”的误判](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#redirect-case>)
 
 章节顺序：DNS到IP → HTTP重定向 → 301与302 → 302误判案例 → 如何判断实际跳转链路。
 
@@ -593,8 +593,8 @@ blog/
 
 来源：
 
-- [STFP报错Connection_reset](<../blog/4.系统网络与安全/4.文件传输/8.STFP报错Connection_reset.md>)
-- [用tcpdump、wireShark分析sftp连接时readtimeout](<../blog/4.系统网络与安全/4.文件传输/6.用tcpdump、wireShark分析sftp连接时readtimeout.md>)
+- [STFP报错Connection_reset](<../blog/4.系统网络与安全/4.文件传输/2.SFTP连接异常排查：超时与连接重置.md#sftp-reset>)
+- [用tcpdump、wireShark分析sftp连接时readtimeout](<../blog/4.系统网络与安全/4.文件传输/2.SFTP连接异常排查：超时与连接重置.md#sftp-timeout>)
 
 章节顺序：连接阶段 → reset案例 → read timeout案例 → SSH握手与抓包证据 → 排查路径；两次故障分别保留。
 
@@ -615,8 +615,8 @@ blog/
 
 来源：
 
-- [CPU使用率和负载](<../blog/4.系统网络与安全/1.Linux/1.CPU使用率和负载.md>)
-- [进程运行信息](<../blog/4.系统网络与安全/1.Linux/7.进程运行信息.md>)
+- [CPU使用率和负载](<../blog/4.系统网络与安全/1.Linux/1.Linux进程与资源排查：线程、CPU负载与OOM.md#cpu-and-load>)
+- [进程运行信息](<../blog/4.系统网络与安全/1.Linux/1.Linux进程与资源排查：线程、CPU负载与OOM.md#process-information>)
 
 章节顺序：CPU使用率 → 活跃任务与负载 → 进程环境变量和启动命令 → 从指标定位到进程。
 
@@ -687,13 +687,13 @@ blog/
 | [刚发现的虫子原来很早之前就有了](<../blog/2.框架与组件/5.Camel与表达式/2.流程执行异常排查：EL分支、环境配置与Camel启动.md#camel-startup-case>) | 保留 | — | `blog/2.框架与组件/5.Camel与表达式/刚发现的虫子原来很早之前就有了.md` |
 | [发现冲突，解决冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#duplicate-class-case>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
 | [小心JS中数字精度损失](<../blog/1.编程与算法/4.数值与时间/2.数值精度与类型转换：Java、EL与JavaScript.md#javascript-integer-case>) | 合并 | M07 | `blog/1.编程与算法/4.数值与时间/数值精度陷阱：Java、EL与JavaScript.md` |
-| [STFP报错Connection_reset](<../blog/4.系统网络与安全/4.文件传输/8.STFP报错Connection_reset.md>) | 合并 | M39 | `blog/4.系统网络与安全/4.文件传输/SFTP连接异常与抓包分析.md` |
+| [STFP报错Connection_reset](<../blog/4.系统网络与安全/4.文件传输/2.SFTP连接异常排查：超时与连接重置.md#sftp-reset>) | 合并 | M39 | `blog/4.系统网络与安全/4.文件传输/SFTP连接异常与抓包分析.md` |
 | [返回值里藏着异常信息](<../blog/5.架构与工程实践/6.问题排查方法/9.返回值里藏着异常信息.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
 | [看堆栈，勿急躁](<../blog/5.架构与工程实践/6.问题排查方法/10.看堆栈，勿急躁.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
 | [归约问题定位思路](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#single-jar-case>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
-| [CA认证的证书为什么还需要手动导入？](<../blog/4.系统网络与安全/5.加密与认证/12.CA认证的证书为什么还需要手动导入？.md>) | 合并 | M34 | `blog/4.系统网络与安全/5.加密与认证/Java证书信任链与证书管理.md` |
-| [Http上传文件的Content-Type格式](<../blog/4.系统网络与安全/2.HTTP与网络/13.Http上传文件的Content-Type格式.md>) | 合并 | M37 | `blog/4.系统网络与安全/2.HTTP与网络/HTTP请求体与消息边界.md` |
-| [nginx反向代理自调用时小心Header里的host](<../blog/4.系统网络与安全/3.Nginx/14.nginx反向代理自调用时小心Header里的host.md>) | 保留 | — | `blog/4.系统网络与安全/3.Nginx/nginx反向代理自调用时小心Header里的host.md` |
+| [CA认证的证书为什么还需要手动导入？](<../blog/4.系统网络与安全/5.加密与认证/3.Java证书信任：证书链、cacerts与PKIX排查.md#certificate-chain-case>) | 合并 | M34 | `blog/4.系统网络与安全/5.加密与认证/Java证书信任链与证书管理.md` |
+| [Http上传文件的Content-Type格式](<../blog/4.系统网络与安全/2.HTTP与网络/3.HTTP请求体：长度、表单编码与文件上传.md#multipart-case>) | 合并 | M37 | `blog/4.系统网络与安全/2.HTTP与网络/HTTP请求体与消息边界.md` |
+| [nginx反向代理自调用时小心Header里的host](<../blog/4.系统网络与安全/3.Nginx/2.Nginx虚拟主机路由：Host复制导致404.md#nginx-host-case>) | 保留 | — | `blog/4.系统网络与安全/3.Nginx/nginx反向代理自调用时小心Header里的host.md` |
 | [Webmethod的IS加入Cluster异常](<../blog/3.数据库与分布式/5.分布式原理/6.WebMethods集群连接异常排查.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/Webmethod的IS加入Cluster异常.md` |
 | [proxool的log4j冲突](<../blog/2.框架与组件/6.日志/1.SLF4J加载、桥接与日志冲突排查.md#proxool-case>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
 | [el中函数调用结果始终为null](<../blog/2.框架与组件/5.Camel与表达式/2.流程执行异常排查：EL分支、环境配置与Camel启动.md#el-branch-case>) | 合并 | M43 | `blog/2.框架与组件/5.Camel与表达式/EL表达式排查：配置匹配与条件分支.md` |
@@ -701,13 +701,13 @@ blog/
 | [Debug时加的观察变量影响了debug](<../blog/5.架构与工程实践/6.问题排查方法/3.Debug时加的观察变量影响了debug.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
 | [ClassNotFound与类加载的全盘委托机制](<../blog/1.编程与算法/3.JVM/1.类加载机制与委托规则.md#class-loading-case>) | 合并 | M03 | `blog/1.编程与算法/3.JVM/类加载机制与委托规则.md` |
 | [日志先行，Debug其次](<../blog/5.架构与工程实践/6.问题排查方法/5.日志先行，Debug其次.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
-| [对Http响应码“302”的误判](<../blog/4.系统网络与安全/2.HTTP与网络/1.对Http响应码“302”的误判.md>) | 合并 | M38 | `blog/4.系统网络与安全/2.HTTP与网络/DNS解析与HTTP重定向.md` |
+| [对Http响应码“302”的误判](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#redirect-case>) | 合并 | M38 | `blog/4.系统网络与安全/2.HTTP与网络/DNS解析与HTTP重定向.md` |
 | [原来是IDE和Rest版本不同步](<../blog/5.架构与工程实践/3.依赖与版本/1.原来是IDE和Rest版本不同步.md>) | 保留 | — | `blog/5.架构与工程实践/3.依赖与版本/原来是IDE和Rest版本不同步.md` |
 | [FTP和sshuttle的故事](<../blog/6.研发工具/4.远程访问/2.FTP和sshuttle的故事.md>) | 合并 | M40 | `blog/6.研发工具/4.远程访问/sshuttle使用与FTP代理边界.md` |
 | [方法返回集合的副本，避免污染](<../blog/1.编程与算法/1.Java基础/2.Map的实现与共享集合边界.md#shared-map-case>) | 合并 | M44 | `blog/1.编程与算法/1.Java基础/Map与共享集合的边界.md` |
-| [签名验证异常](<../blog/4.系统网络与安全/2.HTTP与网络/4.签名验证异常.md>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
+| [签名验证异常](<../blog/4.系统网络与安全/2.HTTP与网络/3.HTTP请求体：长度、表单编码与文件上传.md#form-encoding-case>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
 | [HttpClient未设置connectTimeout导致线程池耗尽](<../blog/2.框架与组件/4.HttpClient/2.HttpClient超时配置与故障排查.md#thread-exhaustion-case>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient未设置connectTimeout导致线程池耗尽.md` |
-| [用tcpdump、wireShark分析sftp连接时readtimeout](<../blog/4.系统网络与安全/4.文件传输/6.用tcpdump、wireShark分析sftp连接时readtimeout.md>) | 合并 | M39 | `blog/4.系统网络与安全/4.文件传输/SFTP连接异常与抓包分析.md` |
+| [用tcpdump、wireShark分析sftp连接时readtimeout](<../blog/4.系统网络与安全/4.文件传输/2.SFTP连接异常排查：超时与连接重置.md#sftp-timeout>) | 合并 | M39 | `blog/4.系统网络与安全/4.文件传输/SFTP连接异常与抓包分析.md` |
 | [MQ积压2亿了](<../blog/3.数据库与分布式/4.消息队列/1.消息队列消费：顺序保障、积压与位点异常.md#backlog-case>) | 合并 | M06 | `blog/3.数据库与分布式/4.消息队列/MQ积压与消费速率异常排查.md` |
 | [MQ消费出现陡增和断崖](<../blog/3.数据库与分布式/4.消息队列/1.消息队列消费：顺序保障、积压与位点异常.md#offset-case>) | 合并 | M06 | `blog/3.数据库与分布式/4.消息队列/MQ积压与消费速率异常排查.md` |
 | [抓包分析http请求超时](<../blog/2.框架与组件/4.HttpClient/2.HttpClient超时配置与故障排查.md#network-timeout-case>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/抓包分析http请求超时.md` |
@@ -745,10 +745,10 @@ blog/
 | [System.currentTimeMillis()与GMT](<../blog/1.编程与算法/4.数值与时间/1.时间与时区：JVM、JDBC与MySQL.md#epoch-time>) | 合并 | M20 | `blog/1.编程与算法/4.数值与时间/时间与时区：JVM、JDBC与MySQL.md` |
 | [StringEscapeUtils](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#string-escaping>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
 | [文件正确写入bom](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#text-bom>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
-| [echo无法清空日志](<../blog/4.系统网络与安全/1.Linux/11.echo无法清空日志.md>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/echo无法清空日志.md` |
+| [echo无法清空日志](<../blog/4.系统网络与安全/1.Linux/4.日志截断后大小恢复：RandomAccessFile案例.md#log-truncation>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/echo无法清空日志.md` |
 | [Gson如何实例化类](<../blog/2.框架与组件/7.序列化/1.JSON反序列化：Gson对象构造与Fastjson类型兼容.md#gson-construction>) | 保留 | — | `blog/2.框架与组件/7.序列化/Gson如何实例化类.md` |
 | [Java异常堆栈丢失仅剩一行](<../blog/1.编程与算法/3.JVM/8.JVM执行与优化：字节码、JIT与FastThrow.md#fast-throw-case>) | 保留 | — | `blog/1.编程与算法/3.JVM/Java异常堆栈丢失仅剩一行.md` |
-| [SFTP和FTPS，HTTPS](<../blog/4.系统网络与安全/5.加密与认证/14.SFTP和FTPS，HTTPS.md>) | 保留 | — | `blog/4.系统网络与安全/5.加密与认证/SFTP和FTPS，HTTPS.md` |
+| [SFTP和FTPS，HTTPS](<../blog/4.系统网络与安全/4.文件传输/1.SFTP、FTPS与HTTPS：协议与客户端选择.md#transfer-protocols>) | 保留 | — | `blog/4.系统网络与安全/5.加密与认证/SFTP和FTPS，HTTPS.md` |
 | [使用hsdb查看运行时类](<../blog/1.编程与算法/3.JVM/9.JVM运行参数与诊断工具.md#hsdb>) | 合并 | M09 | `blog/1.编程与算法/3.JVM/JVM运行参数与诊断工具.md` |
 | [ServiceLoader](<../blog/1.编程与算法/1.Java基础/3.JavaSPI与ServiceLoader加载机制.md>) | 保留 | — | `blog/1.编程与算法/1.Java基础/ServiceLoader.md` |
 | [JMM](<../blog/1.编程与算法/2.Java并发/2.Java内存模型.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/JMM.md` |
@@ -867,14 +867,14 @@ blog/
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [CPU使用率和负载](<../blog/4.系统网络与安全/1.Linux/1.CPU使用率和负载.md>) | 合并 | M41 | `blog/4.系统网络与安全/1.Linux/Linux CPU负载与进程信息.md` |
-| [Debian包管理](<../blog/4.系统网络与安全/1.Linux/2.Debian包管理.md>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/Debian包管理.md` |
+| [CPU使用率和负载](<../blog/4.系统网络与安全/1.Linux/1.Linux进程与资源排查：线程、CPU负载与OOM.md#cpu-and-load>) | 合并 | M41 | `blog/4.系统网络与安全/1.Linux/Linux CPU负载与进程信息.md` |
+| [Debian包管理](<../blog/4.系统网络与安全/1.Linux/2.Debian包管理与仓库签名验证.md#debian-packages>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/Debian包管理.md` |
 | [同步异步和阻塞非阻塞](<../blog/2.框架与组件/2.Netty/1.JavaIO模型：同步异步、阻塞非阻塞与NIO.md#io-dimensions>) | 合并 | M42 | `blog/2.框架与组件/2.Netty/IO模型：同步异步与阻塞非阻塞.md` |
-| [User_vs_Kernel](<../blog/4.系统网络与安全/1.Linux/4.User_vs_Kernel.md>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/User_vs_Kernel.md` |
+| [User_vs_Kernel](<../blog/4.系统网络与安全/1.Linux/1.Linux进程与资源排查：线程、CPU负载与OOM.md#threads-and-modes>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/User_vs_Kernel.md` |
 | [Vim笔记](<../blog/6.研发工具/3.开发环境/5.Vim笔记.md>) | 保留 | — | `blog/6.研发工具/3.开发环境/Vim笔记.md` |
-| [OOM_Killer](<../blog/4.系统网络与安全/1.Linux/6.OOM_Killer.md>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/OOM_Killer.md` |
-| [进程运行信息](<../blog/4.系统网络与安全/1.Linux/7.进程运行信息.md>) | 合并 | M41 | `blog/4.系统网络与安全/1.Linux/Linux CPU负载与进程信息.md` |
-| [shell脚本编写](<../blog/4.系统网络与安全/1.Linux/8.shell脚本编写.md>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/shell脚本编写.md` |
+| [OOM_Killer](<../blog/4.系统网络与安全/1.Linux/1.Linux进程与资源排查：线程、CPU负载与OOM.md#oom-killer>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/OOM_Killer.md` |
+| [进程运行信息](<../blog/4.系统网络与安全/1.Linux/1.Linux进程与资源排查：线程、CPU负载与OOM.md#process-information>) | 合并 | M41 | `blog/4.系统网络与安全/1.Linux/Linux CPU负载与进程信息.md` |
+| [shell脚本编写](<../blog/4.系统网络与安全/1.Linux/3.Bash脚本：参数、文本处理与错误判断.md#bash-scripting>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/shell脚本编写.md` |
 
 ### 原目录：7.分布式中间件
 
@@ -934,14 +934,14 @@ blog/
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [网络上行和下行](<../blog/4.系统网络与安全/2.HTTP与网络/1.网络上行和下行.md>) | 保留 | — | `blog/4.系统网络与安全/2.HTTP与网络/网络上行和下行.md` |
-| [负载均衡4层和7层区别](<../blog/4.系统网络与安全/2.HTTP与网络/2.负载均衡4层和7层区别.md>) | 保留 | — | `blog/4.系统网络与安全/2.HTTP与网络/负载均衡4层和7层区别.md` |
-| [session_cookie_token](<../blog/4.系统网络与安全/6.Web安全/3.session_cookie_token.md>) | 保留 | — | `blog/4.系统网络与安全/6.Web安全/session_cookie_token.md` |
+| [网络上行和下行](<../blog/4.系统网络与安全/2.HTTP与网络/1.网络流量方向与四层、七层负载均衡.md#traffic-directions>) | 保留 | — | `blog/4.系统网络与安全/2.HTTP与网络/网络上行和下行.md` |
+| [负载均衡4层和7层区别](<../blog/4.系统网络与安全/2.HTTP与网络/1.网络流量方向与四层、七层负载均衡.md#load-balancing>) | 保留 | — | `blog/4.系统网络与安全/2.HTTP与网络/负载均衡4层和7层区别.md` |
+| [session_cookie_token](<../blog/4.系统网络与安全/6.Web安全/1.浏览器同源与身份状态：Cookie、Session、Token与跨域.md#identity-state>) | 保留 | — | `blog/4.系统网络与安全/6.Web安全/session_cookie_token.md` |
 | [笔记本通过网线分享网络给台式机](<../blog/6.研发工具/4.远程访问/4.笔记本通过网线分享网络给台式机.md>) | 保留 | — | `blog/6.研发工具/4.远程访问/笔记本通过网线分享网络给台式机.md` |
-| [DNS和URL重定向](<../blog/4.系统网络与安全/2.HTTP与网络/5.DNS和URL重定向.md>) | 合并 | M38 | `blog/4.系统网络与安全/2.HTTP与网络/DNS解析与HTTP重定向.md` |
-| [URI格式](<../blog/4.系统网络与安全/2.HTTP与网络/6.URI格式.md>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
-| [Http_trailing_slashes](<../blog/4.系统网络与安全/2.HTTP与网络/7.Http_trailing_slashes.md>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
-| [Http_Content-Length](<../blog/4.系统网络与安全/2.HTTP与网络/8.Http_Content-Length.md>) | 合并 | M37 | `blog/4.系统网络与安全/2.HTTP与网络/HTTP请求体与消息边界.md` |
+| [DNS和URL重定向](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#dns-and-redirect>) | 合并 | M38 | `blog/4.系统网络与安全/2.HTTP与网络/DNS解析与HTTP重定向.md` |
+| [URI格式](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#uri-format>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
+| [Http_trailing_slashes](<../blog/4.系统网络与安全/2.HTTP与网络/2.从域名到资源：DNS、URI与HTTP重定向.md#trailing-slash>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
+| [Http_Content-Length](<../blog/4.系统网络与安全/2.HTTP与网络/3.HTTP请求体：长度、表单编码与文件上传.md#content-length>) | 合并 | M37 | `blog/4.系统网络与安全/2.HTTP与网络/HTTP请求体与消息边界.md` |
 | [请求代理配置](<../blog/6.研发工具/4.远程访问/9.请求代理配置.md>) | 保留 | — | `blog/6.研发工具/4.远程访问/请求代理配置.md` |
 
 ### 原目录：12.工程实践
@@ -968,18 +968,18 @@ blog/
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [XSRF和XSS](<../blog/4.系统网络与安全/6.Web安全/1.XSRF和XSS.md>) | 保留 | — | `blog/4.系统网络与安全/6.Web安全/XSRF和XSS.md` |
-| [浏览器跨域](<../blog/4.系统网络与安全/6.Web安全/2.浏览器跨域.md>) | 保留 | — | `blog/4.系统网络与安全/6.Web安全/浏览器跨域.md` |
-| [非对称密码的私钥包含了公钥信息](<../blog/4.系统网络与安全/5.加密与认证/3.非对称密码的私钥包含了公钥信息.md>) | 合并 | M35 | `blog/4.系统网络与安全/5.加密与认证/SSH密钥结构与格式兼容.md` |
-| [RSA与Padding模式](<../blog/4.系统网络与安全/5.加密与认证/4.RSA与Padding模式.md>) | 保留 | — | `blog/4.系统网络与安全/5.加密与认证/RSA与Padding模式.md` |
-| [ssh-keygen生成PEM格式密钥](<../blog/4.系统网络与安全/5.加密与认证/5.ssh-keygen生成PEM格式密钥.md>) | 合并 | M35 | `blog/4.系统网络与安全/5.加密与认证/SSH密钥结构与格式兼容.md` |
-| [cacert证书查看和导入](<../blog/4.系统网络与安全/5.加密与认证/6.cacert证书查看和导入.md>) | 合并 | M34 | `blog/4.系统网络与安全/5.加密与认证/Java证书信任链与证书管理.md` |
+| [XSRF和XSS](<../blog/4.系统网络与安全/6.Web安全/2.CSRF与XSS：攻击机制与防护边界.md#csrf-and-xss>) | 保留 | — | `blog/4.系统网络与安全/6.Web安全/XSRF和XSS.md` |
+| [浏览器跨域](<../blog/4.系统网络与安全/6.Web安全/1.浏览器同源与身份状态：Cookie、Session、Token与跨域.md#same-origin-and-cors>) | 保留 | — | `blog/4.系统网络与安全/6.Web安全/浏览器跨域.md` |
+| [非对称密码的私钥包含了公钥信息](<../blog/4.系统网络与安全/5.加密与认证/1.SSH密钥：公钥推导与私钥格式兼容.md#public-key-derivation>) | 合并 | M35 | `blog/4.系统网络与安全/5.加密与认证/SSH密钥结构与格式兼容.md` |
+| [RSA与Padding模式](<../blog/4.系统网络与安全/5.加密与认证/2.RSA加密与随机填充.md#rsa-padding>) | 保留 | — | `blog/4.系统网络与安全/5.加密与认证/RSA与Padding模式.md` |
+| [ssh-keygen生成PEM格式密钥](<../blog/4.系统网络与安全/5.加密与认证/1.SSH密钥：公钥推导与私钥格式兼容.md#private-key-format>) | 合并 | M35 | `blog/4.系统网络与安全/5.加密与认证/SSH密钥结构与格式兼容.md` |
+| [cacert证书查看和导入](<../blog/4.系统网络与安全/5.加密与认证/3.Java证书信任：证书链、cacerts与PKIX排查.md#certificate-tools>) | 合并 | M34 | `blog/4.系统网络与安全/5.加密与认证/Java证书信任链与证书管理.md` |
 
 ### 原目录：14.容器
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [Nginx架构翻译](<../blog/4.系统网络与安全/3.Nginx/1.Nginx架构翻译.md>) | 保留 | — | `blog/4.系统网络与安全/3.Nginx/Nginx架构翻译.md` |
+| [Nginx架构翻译](<../blog/4.系统网络与安全/3.Nginx/1.Nginx进程模型与事件驱动架构：译文.md#nginx-architecture>) | 保留 | — | `blog/4.系统网络与安全/3.Nginx/Nginx架构翻译.md` |
 
 ### 原目录：15.学习
 
