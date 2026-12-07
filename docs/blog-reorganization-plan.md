@@ -1,6 +1,6 @@
 # Blog文章体系与目录重规划
 
-日期：2026-12-07。状态：目录已按8个主题调整，文章保持独立；合并、改名、导读与归档仍为后续规划。
+日期：2026-12-07。状态：8个主题目录已调整；编程与算法已按确认方案整理为33篇，其余主题的合并、导读与归档仍为后续规划。
 
 ## 整理目标
 
@@ -20,7 +20,7 @@
 
 ## 当前目录（已调整）
 
-已采用两层编号目录，兼容现有README遍历和Hexo分类工具。本轮保持261篇文章独立，保留原文件名与编号，迁移图片、附件及草稿，修正文内链接。后续合并时再讨论文章命名和专题阅读顺序。
+已采用两层编号目录，兼容现有README遍历和Hexo分类工具。目录调整阶段保留了261篇独立文章；随后编程与算法按确认方案由50篇整理为33篇。该模块当前方案见[编程与算法调整记录](programming-article-reorganization.md)，下文全站合并清单保留为初版规划快照。
 
 ```text
 blog/
@@ -168,10 +168,10 @@ blog/
 
 来源：
 
-- [包冲突](<../blog/1.编程与算法/3.JVM/1.包冲突.md>)
-- [发现冲突，解决冲突](<../blog/1.编程与算法/3.JVM/6.发现冲突，解决冲突.md>)
-- [归约问题定位思路](<../blog/1.编程与算法/3.JVM/11.归约问题定位思路.md>)
-- [commons-io依赖冲突](<../blog/1.编程与算法/3.JVM/11.commons-io依赖冲突.md>)
+- [包冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#class-conflict-principles>)
+- [发现冲突，解决冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#duplicate-class-case>)
+- [归约问题定位思路](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#single-jar-case>)
+- [commons-io依赖冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#commons-io-case>)
 
 章节顺序：类冲突与依赖冲突的区别 → 相同坐标的版本选择 → 不同JAR含同名类 → 定位实际加载来源 → singleJar与commons-io案例。
 
@@ -181,8 +181,8 @@ blog/
 
 来源：
 
-- [类加载机制](<../blog/1.编程与算法/3.JVM/1.类加载机制.md>)
-- [ClassNotFound与类加载的全盘委托机制](<../blog/1.编程与算法/3.JVM/4.ClassNotFound与类加载的全盘委托机制.md>)
+- [类加载机制](<../blog/1.编程与算法/3.JVM/1.类加载机制与委托规则.md#class-loading>)
+- [ClassNotFound与类加载的全盘委托机制](<../blog/1.编程与算法/3.JVM/1.类加载机制与委托规则.md#class-loading-case>)
 
 章节顺序：类加载阶段 → 委派与定义类加载器 → 依赖类的加载 → 自定义类加载器案例；URLClassPath和Tomcat源码文章保持独立。
 
@@ -205,10 +205,10 @@ blog/
 
 来源：
 
-- [内存飚高排查（一）](<../blog/1.编程与算法/3.JVM/14.内存飚高排查（一）.md>)
-- [内存飚高排查（二）](<../blog/1.编程与算法/3.JVM/15.内存飚高排查（二）.md>)
-- [内存飚高排查（三）](<../blog/1.编程与算法/3.JVM/16.内存飚高排查（三）.md>)
-- [内存飚高排查（四）](<../blog/1.编程与算法/3.JVM/17.内存飚高排查（四）.md>)
+- [内存飚高排查（一）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#mail-scan-case>)
+- [内存飚高排查（二）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#async-log-case>)
+- [内存飚高排查（三）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#finalizer-case>)
+- [内存飚高排查（四）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#ftp-retention-case>)
 
 章节顺序：现象与指标 → 排查入口 → 四个独立案例及证据链 → 横向比较 → 排查顺序；不要把不同原因改写成同一次事故。
 
@@ -229,9 +229,9 @@ blog/
 
 来源：
 
-- [小心JS中数字精度损失](<../blog/1.编程与算法/4.数值与时间/7.小心JS中数字精度损失.md>)
-- [el表达式与BigDecimal](<../blog/1.编程与算法/4.数值与时间/2.el表达式与BigDecimal.md>)
-- [因浮点精度损失了1分钱](<../blog/1.编程与算法/4.数值与时间/3.因浮点精度损失了1分钱.md>)
+- [小心JS中数字精度损失](<../blog/1.编程与算法/4.数值与时间/2.数值精度与类型转换：Java、EL与JavaScript.md#javascript-integer-case>)
+- [el表达式与BigDecimal](<../blog/1.编程与算法/4.数值与时间/2.数值精度与类型转换：Java、EL与JavaScript.md#el-division-case>)
+- [因浮点精度损失了1分钱](<../blog/1.编程与算法/4.数值与时间/2.数值精度与类型转换：Java、EL与JavaScript.md#money-precision-case>)
 
 章节顺序：浮点与十进制表示 → Java金额换算案例 → EL类型转换案例 → JavaScript整数精度案例 → 跨端传输约定；明确三类问题的不同边界。
 
@@ -241,8 +241,8 @@ blog/
 
 来源：
 
-- [工厂类中使用ThreadLocal的陷阱](<../blog/1.编程与算法/2.Java并发/5.工厂类中使用ThreadLocal的陷阱.md>)
-- [ThreadLocal内存泄漏](<../blog/1.编程与算法/2.Java并发/7.ThreadLocal内存泄漏.md>)
+- [工厂类中使用ThreadLocal的陷阱](<../blog/1.编程与算法/2.Java并发/7.ThreadLocal：线程隔离、工厂误用与内存泄漏.md#thread-local-factory>)
+- [ThreadLocal内存泄漏](<../blog/1.编程与算法/2.Java并发/7.ThreadLocal：线程隔离、工厂误用与内存泄漏.md#thread-local-lifetime>)
 
 章节顺序：线程隔离与对象生命周期 → 工厂类误用 → 泄漏原因 → 清理时机 → 使用检查项。
 
@@ -252,9 +252,9 @@ blog/
 
 来源：
 
-- [JDK自带的性能监控工具](<../blog/1.编程与算法/3.JVM/5.JDK自带的性能监控工具.md>)
-- [JVM运行参数](<../blog/1.编程与算法/3.JVM/7.JVM运行参数.md>)
-- [使用hsdb查看运行时类](<../blog/1.编程与算法/3.JVM/15.使用hsdb查看运行时类.md>)
+- [JDK自带的性能监控工具](<../blog/1.编程与算法/3.JVM/9.JVM运行参数与诊断工具.md#jdk-tools>)
+- [JVM运行参数](<../blog/1.编程与算法/3.JVM/9.JVM运行参数与诊断工具.md#jvm-flags>)
+- [使用hsdb查看运行时类](<../blog/1.编程与算法/3.JVM/9.JVM运行参数与诊断工具.md#hsdb>)
 
 章节顺序：参数种类 → 查看实际参数 → 线程与堆诊断 → hsdb查看运行时类 → 命令适用JDK版本。
 
@@ -264,9 +264,9 @@ blog/
 
 来源：
 
-- [String](<../blog/1.编程与算法/1.Java基础/2.String.md>)
-- [StringEscapeUtils](<../blog/1.编程与算法/1.Java基础/9.StringEscapeUtils.md>)
-- [文件正确写入bom](<../blog/1.编程与算法/1.Java基础/10.文件正确写入bom.md>)
+- [String](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#string-operations>)
+- [StringEscapeUtils](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#string-escaping>)
+- [文件正确写入bom](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#text-bom>)
 
 章节顺序：字符与字节转换 → 明确编码 → 转义与反转义 → BOM与文件读写；String.compareTo原有内容作为字符串操作附节。
 
@@ -287,8 +287,8 @@ blog/
 
 来源：
 
-- [go包和模块](<../blog/1.编程与算法/5.Go/1.go包和模块.md>)
-- [依赖树查看](<../blog/1.编程与算法/5.Go/3.依赖树查看.md>)
+- [go包和模块](<../blog/1.编程与算法/5.Go/1.Go包、模块与依赖管理.md#go-packages-modules>)
+- [依赖树查看](<../blog/1.编程与算法/5.Go/1.Go包、模块与依赖管理.md#go-dependency-tools>)
 
 章节顺序：包名与目录名 → import与模块路径 → 依赖解析 → 查看依赖树 → 排查步骤。
 
@@ -379,9 +379,9 @@ blog/
 
 来源：
 
-- [System.currentTimeMillis()与GMT](<../blog/1.编程与算法/4.数值与时间/8.System.currentTimeMillis()与GMT.md>)
-- [时区与时间：Mysql，JDBC，JVM](<../blog/1.编程与算法/4.数值与时间/1.时区与时间：Mysql，JDBC，JVM.md>)
-- [JDBC的时区调停](<../blog/1.编程与算法/4.数值与时间/13.JDBC的时区调停.md>)
+- [System.currentTimeMillis()与GMT](<../blog/1.编程与算法/4.数值与时间/1.时间与时区：JVM、JDBC与MySQL.md#epoch-time>)
+- [时区与时间：Mysql，JDBC，JVM](<../blog/1.编程与算法/4.数值与时间/1.时间与时区：JVM、JDBC与MySQL.md#jdbc-mysql-time>)
+- [JDBC的时区调停](<../blog/1.编程与算法/4.数值与时间/1.时间与时区：JVM、JDBC与MySQL.md#timezone-case>)
 
 章节顺序：时间戳与本地时间 → JVM时区 → JDBC转换 → MySQL时间类型 → 完整读写链路 → 配置与验证。
 
@@ -648,8 +648,8 @@ blog/
 
 来源：
 
-- [Map](<../blog/1.编程与算法/1.Java基础/3.Map.md>)
-- [方法返回集合的副本，避免污染](<../blog/1.编程与算法/1.Java基础/3.方法返回集合的副本，避免污染.md>)
+- [Map](<../blog/1.编程与算法/1.Java基础/2.Map的实现与共享集合边界.md#map-internals>)
+- [方法返回集合的副本，避免污染](<../blog/1.编程与算法/1.Java基础/2.Map的实现与共享集合边界.md#shared-map-case>)
 
 章节顺序：Map存储结构与put流程 → 可变集合与共享引用 → 返回副本 → 商家函数注册污染案例 → 不可修改视图与副本的区别。
 
@@ -685,12 +685,12 @@ blog/
 | [这不是我想要的日志](<../blog/2.框架与组件/6.日志/3.这不是我想要的日志.md>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
 | [模糊的异常信息让人蒙圈](<../blog/5.架构与工程实践/6.问题排查方法/4.模糊的异常信息让人蒙圈.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
 | [刚发现的虫子原来很早之前就有了](<../blog/2.框架与组件/5.Camel与表达式/5.刚发现的虫子原来很早之前就有了.md>) | 保留 | — | `blog/2.框架与组件/5.Camel与表达式/刚发现的虫子原来很早之前就有了.md` |
-| [发现冲突，解决冲突](<../blog/1.编程与算法/3.JVM/6.发现冲突，解决冲突.md>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
-| [小心JS中数字精度损失](<../blog/1.编程与算法/4.数值与时间/7.小心JS中数字精度损失.md>) | 合并 | M07 | `blog/1.编程与算法/4.数值与时间/数值精度陷阱：Java、EL与JavaScript.md` |
+| [发现冲突，解决冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#duplicate-class-case>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
+| [小心JS中数字精度损失](<../blog/1.编程与算法/4.数值与时间/2.数值精度与类型转换：Java、EL与JavaScript.md#javascript-integer-case>) | 合并 | M07 | `blog/1.编程与算法/4.数值与时间/数值精度陷阱：Java、EL与JavaScript.md` |
 | [STFP报错Connection_reset](<../blog/4.系统网络与安全/4.文件传输/8.STFP报错Connection_reset.md>) | 合并 | M39 | `blog/4.系统网络与安全/4.文件传输/SFTP连接异常与抓包分析.md` |
 | [返回值里藏着异常信息](<../blog/5.架构与工程实践/6.问题排查方法/9.返回值里藏着异常信息.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
 | [看堆栈，勿急躁](<../blog/5.架构与工程实践/6.问题排查方法/10.看堆栈，勿急躁.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
-| [归约问题定位思路](<../blog/1.编程与算法/3.JVM/11.归约问题定位思路.md>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
+| [归约问题定位思路](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#single-jar-case>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
 | [CA认证的证书为什么还需要手动导入？](<../blog/4.系统网络与安全/5.加密与认证/12.CA认证的证书为什么还需要手动导入？.md>) | 合并 | M34 | `blog/4.系统网络与安全/5.加密与认证/Java证书信任链与证书管理.md` |
 | [Http上传文件的Content-Type格式](<../blog/4.系统网络与安全/2.HTTP与网络/13.Http上传文件的Content-Type格式.md>) | 合并 | M37 | `blog/4.系统网络与安全/2.HTTP与网络/HTTP请求体与消息边界.md` |
 | [nginx反向代理自调用时小心Header里的host](<../blog/4.系统网络与安全/3.Nginx/14.nginx反向代理自调用时小心Header里的host.md>) | 保留 | — | `blog/4.系统网络与安全/3.Nginx/nginx反向代理自调用时小心Header里的host.md` |
@@ -699,74 +699,74 @@ blog/
 | [el中函数调用结果始终为null](<../blog/2.框架与组件/5.Camel与表达式/1.el中函数调用结果始终为null.md>) | 合并 | M43 | `blog/2.框架与组件/5.Camel与表达式/EL表达式排查：配置匹配与条件分支.md` |
 | [Debug时科学观察变量](<../blog/5.架构与工程实践/6.问题排查方法/2.Debug时科学观察变量.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
 | [Debug时加的观察变量影响了debug](<../blog/5.架构与工程实践/6.问题排查方法/3.Debug时加的观察变量影响了debug.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
-| [ClassNotFound与类加载的全盘委托机制](<../blog/1.编程与算法/3.JVM/4.ClassNotFound与类加载的全盘委托机制.md>) | 合并 | M03 | `blog/1.编程与算法/3.JVM/类加载机制与委托规则.md` |
+| [ClassNotFound与类加载的全盘委托机制](<../blog/1.编程与算法/3.JVM/1.类加载机制与委托规则.md#class-loading-case>) | 合并 | M03 | `blog/1.编程与算法/3.JVM/类加载机制与委托规则.md` |
 | [日志先行，Debug其次](<../blog/5.架构与工程实践/6.问题排查方法/5.日志先行，Debug其次.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
 | [对Http响应码“302”的误判](<../blog/4.系统网络与安全/2.HTTP与网络/1.对Http响应码“302”的误判.md>) | 合并 | M38 | `blog/4.系统网络与安全/2.HTTP与网络/DNS解析与HTTP重定向.md` |
 | [原来是IDE和Rest版本不同步](<../blog/5.架构与工程实践/3.依赖与版本/1.原来是IDE和Rest版本不同步.md>) | 保留 | — | `blog/5.架构与工程实践/3.依赖与版本/原来是IDE和Rest版本不同步.md` |
 | [FTP和sshuttle的故事](<../blog/6.研发工具/4.远程访问/2.FTP和sshuttle的故事.md>) | 合并 | M40 | `blog/6.研发工具/4.远程访问/sshuttle使用与FTP代理边界.md` |
-| [方法返回集合的副本，避免污染](<../blog/1.编程与算法/1.Java基础/3.方法返回集合的副本，避免污染.md>) | 合并 | M44 | `blog/1.编程与算法/1.Java基础/Map与共享集合的边界.md` |
+| [方法返回集合的副本，避免污染](<../blog/1.编程与算法/1.Java基础/2.Map的实现与共享集合边界.md#shared-map-case>) | 合并 | M44 | `blog/1.编程与算法/1.Java基础/Map与共享集合的边界.md` |
 | [签名验证异常](<../blog/4.系统网络与安全/2.HTTP与网络/4.签名验证异常.md>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
 | [HttpClient未设置connectTimeout导致线程池耗尽](<../blog/2.框架与组件/4.HttpClient/5.HttpClient未设置connectTimeout导致线程池耗尽.md>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient未设置connectTimeout导致线程池耗尽.md` |
 | [用tcpdump、wireShark分析sftp连接时readtimeout](<../blog/4.系统网络与安全/4.文件传输/6.用tcpdump、wireShark分析sftp连接时readtimeout.md>) | 合并 | M39 | `blog/4.系统网络与安全/4.文件传输/SFTP连接异常与抓包分析.md` |
 | [MQ积压2亿了](<../blog/3.数据库与分布式/4.消息队列/7.MQ积压2亿了.md>) | 合并 | M06 | `blog/3.数据库与分布式/4.消息队列/MQ积压与消费速率异常排查.md` |
 | [MQ消费出现陡增和断崖](<../blog/3.数据库与分布式/4.消息队列/8.MQ消费出现陡增和断崖.md>) | 合并 | M06 | `blog/3.数据库与分布式/4.消息队列/MQ积压与消费速率异常排查.md` |
 | [抓包分析http请求超时](<../blog/2.框架与组件/4.HttpClient/9.抓包分析http请求超时.md>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/抓包分析http请求超时.md` |
-| [CPU飚高排查](<../blog/1.编程与算法/3.JVM/10.CPU飚高排查.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/CPU飚高排查.md` |
-| [commons-io依赖冲突](<../blog/1.编程与算法/3.JVM/11.commons-io依赖冲突.md>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
+| [CPU飚高排查](<../blog/1.编程与算法/3.JVM/10.CPU飙高排查：从GC线程到日志冲突.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/CPU飚高排查.md` |
+| [commons-io依赖冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#commons-io-case>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
 | [wsdl获取逻辑修改事故的复盘](<../blog/5.架构与工程实践/2.抽象与重构/12.wsdl获取逻辑修改事故的复盘.md>) | 保留 | — | `blog/5.架构与工程实践/2.抽象与重构/wsdl获取逻辑修改事故的复盘.md` |
 | [Maven间接依赖未下载](<../blog/6.研发工具/2.Maven/13.Maven间接依赖未下载.md>) | 合并 | M17 | `blog/6.研发工具/2.Maven/Maven依赖管理与解析问题.md` |
-| [内存飚高排查（一）](<../blog/1.编程与算法/3.JVM/14.内存飚高排查（一）.md>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
-| [内存飚高排查（二）](<../blog/1.编程与算法/3.JVM/15.内存飚高排查（二）.md>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
-| [内存飚高排查（三）](<../blog/1.编程与算法/3.JVM/16.内存飚高排查（三）.md>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
-| [内存飚高排查（四）](<../blog/1.编程与算法/3.JVM/17.内存飚高排查（四）.md>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
+| [内存飚高排查（一）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#mail-scan-case>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
+| [内存飚高排查（二）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#async-log-case>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
+| [内存飚高排查（三）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#finalizer-case>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
+| [内存飚高排查（四）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#ftp-retention-case>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
 | [单元测试才是绩效的保命符](<../blog/2.框架与组件/8.测试/1.单元测试才是绩效的保命符.md>) | 合并 | M11 | `blog/2.框架与组件/8.测试/单元测试：断言、边界与回归案例.md` |
-| [el表达式与BigDecimal](<../blog/1.编程与算法/4.数值与时间/2.el表达式与BigDecimal.md>) | 合并 | M07 | `blog/1.编程与算法/4.数值与时间/数值精度陷阱：Java、EL与JavaScript.md` |
-| [因浮点精度损失了1分钱](<../blog/1.编程与算法/4.数值与时间/3.因浮点精度损失了1分钱.md>) | 合并 | M07 | `blog/1.编程与算法/4.数值与时间/数值精度陷阱：Java、EL与JavaScript.md` |
+| [el表达式与BigDecimal](<../blog/1.编程与算法/4.数值与时间/2.数值精度与类型转换：Java、EL与JavaScript.md#el-division-case>) | 合并 | M07 | `blog/1.编程与算法/4.数值与时间/数值精度陷阱：Java、EL与JavaScript.md` |
+| [因浮点精度损失了1分钱](<../blog/1.编程与算法/4.数值与时间/2.数值精度与类型转换：Java、EL与JavaScript.md#money-precision-case>) | 合并 | M07 | `blog/1.编程与算法/4.数值与时间/数值精度陷阱：Java、EL与JavaScript.md` |
 
 ### 原目录：2.Golang
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [go包和模块](<../blog/1.编程与算法/5.Go/1.go包和模块.md>) | 合并 | M12 | `blog/1.编程与算法/5.Go/Go包、模块与依赖管理.md` |
-| [共享变量](<../blog/1.编程与算法/5.Go/2.共享变量.md>) | 保留 | — | `blog/1.编程与算法/5.Go/共享变量.md` |
-| [依赖树查看](<../blog/1.编程与算法/5.Go/3.依赖树查看.md>) | 合并 | M12 | `blog/1.编程与算法/5.Go/Go包、模块与依赖管理.md` |
+| [go包和模块](<../blog/1.编程与算法/5.Go/1.Go包、模块与依赖管理.md#go-packages-modules>) | 合并 | M12 | `blog/1.编程与算法/5.Go/Go包、模块与依赖管理.md` |
+| [共享变量](<../blog/1.编程与算法/5.Go/2.Go配置与参数传递：编译注入、命令行和环境变量.md>) | 保留 | — | `blog/1.编程与算法/5.Go/共享变量.md` |
+| [依赖树查看](<../blog/1.编程与算法/5.Go/1.Go包、模块与依赖管理.md#go-dependency-tools>) | 合并 | M12 | `blog/1.编程与算法/5.Go/Go包、模块与依赖管理.md` |
 
 ### 原目录：3.Java
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [包冲突](<../blog/1.编程与算法/3.JVM/1.包冲突.md>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
-| [String](<../blog/1.编程与算法/1.Java基础/2.String.md>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
-| [Map](<../blog/1.编程与算法/1.Java基础/3.Map.md>) | 合并 | M44 | `blog/1.编程与算法/1.Java基础/Map与共享集合的边界.md` |
+| [包冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#class-conflict-principles>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
+| [String](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#string-operations>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
+| [Map](<../blog/1.编程与算法/1.Java基础/2.Map的实现与共享集合边界.md#map-internals>) | 合并 | M44 | `blog/1.编程与算法/1.Java基础/Map与共享集合的边界.md` |
 | [断言](<../blog/2.框架与组件/8.测试/4.断言.md>) | 合并 | M11 | `blog/2.框架与组件/8.测试/单元测试：断言、边界与回归案例.md` |
-| [工厂类中使用ThreadLocal的陷阱](<../blog/1.编程与算法/2.Java并发/5.工厂类中使用ThreadLocal的陷阱.md>) | 合并 | M08 | `blog/1.编程与算法/2.Java并发/ThreadLocal的使用陷阱与内存泄漏.md` |
-| [误用BlockingQueue方法导致日志丢失](<../blog/1.编程与算法/2.Java并发/6.误用BlockingQueue方法导致日志丢失.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/误用BlockingQueue方法导致日志丢失.md` |
+| [工厂类中使用ThreadLocal的陷阱](<../blog/1.编程与算法/2.Java并发/7.ThreadLocal：线程隔离、工厂误用与内存泄漏.md#thread-local-factory>) | 合并 | M08 | `blog/1.编程与算法/2.Java并发/ThreadLocal的使用陷阱与内存泄漏.md` |
+| [误用BlockingQueue方法导致日志丢失](<../blog/1.编程与算法/2.Java并发/8.BlockingQueue方法语义与异步日志丢失.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/误用BlockingQueue方法导致日志丢失.md` |
 | [SLF4J日志框架](<../blog/2.框架与组件/6.日志/7.SLF4J日志框架.md>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
-| [System.currentTimeMillis()与GMT](<../blog/1.编程与算法/4.数值与时间/8.System.currentTimeMillis()与GMT.md>) | 合并 | M20 | `blog/1.编程与算法/4.数值与时间/时间与时区：JVM、JDBC与MySQL.md` |
-| [StringEscapeUtils](<../blog/1.编程与算法/1.Java基础/9.StringEscapeUtils.md>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
-| [文件正确写入bom](<../blog/1.编程与算法/1.Java基础/10.文件正确写入bom.md>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
+| [System.currentTimeMillis()与GMT](<../blog/1.编程与算法/4.数值与时间/1.时间与时区：JVM、JDBC与MySQL.md#epoch-time>) | 合并 | M20 | `blog/1.编程与算法/4.数值与时间/时间与时区：JVM、JDBC与MySQL.md` |
+| [StringEscapeUtils](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#string-escaping>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
+| [文件正确写入bom](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#text-bom>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
 | [echo无法清空日志](<../blog/4.系统网络与安全/1.Linux/11.echo无法清空日志.md>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/echo无法清空日志.md` |
 | [Gson如何实例化类](<../blog/2.框架与组件/7.序列化/12.Gson如何实例化类.md>) | 保留 | — | `blog/2.框架与组件/7.序列化/Gson如何实例化类.md` |
-| [Java异常堆栈丢失仅剩一行](<../blog/1.编程与算法/3.JVM/13.Java异常堆栈丢失仅剩一行.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/Java异常堆栈丢失仅剩一行.md` |
+| [Java异常堆栈丢失仅剩一行](<../blog/1.编程与算法/3.JVM/8.JVM执行与优化：字节码、JIT与FastThrow.md#fast-throw-case>) | 保留 | — | `blog/1.编程与算法/3.JVM/Java异常堆栈丢失仅剩一行.md` |
 | [SFTP和FTPS，HTTPS](<../blog/4.系统网络与安全/5.加密与认证/14.SFTP和FTPS，HTTPS.md>) | 保留 | — | `blog/4.系统网络与安全/5.加密与认证/SFTP和FTPS，HTTPS.md` |
-| [使用hsdb查看运行时类](<../blog/1.编程与算法/3.JVM/15.使用hsdb查看运行时类.md>) | 合并 | M09 | `blog/1.编程与算法/3.JVM/JVM运行参数与诊断工具.md` |
-| [ServiceLoader](<../blog/1.编程与算法/1.Java基础/16.ServiceLoader.md>) | 保留 | — | `blog/1.编程与算法/1.Java基础/ServiceLoader.md` |
-| [JMM](<../blog/1.编程与算法/2.Java并发/1.JMM.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/JMM.md` |
-| [CPU内存模型和LOCK指令](<../blog/1.编程与算法/2.Java并发/2.CPU内存模型和LOCK指令.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/CPU内存模型和LOCK指令.md` |
-| [volatile](<../blog/1.编程与算法/2.Java并发/3.volatile.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/volatile.md` |
-| [synchronized](<../blog/1.编程与算法/2.Java并发/4.synchronized.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/synchronized.md` |
-| [AQS及其实现](<../blog/1.编程与算法/2.Java并发/5.AQS及其实现.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/AQS及其实现.md` |
-| [线程池剖析](<../blog/1.编程与算法/2.Java并发/6.线程池剖析.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/线程池剖析.md` |
-| [ThreadLocal内存泄漏](<../blog/1.编程与算法/2.Java并发/7.ThreadLocal内存泄漏.md>) | 合并 | M08 | `blog/1.编程与算法/2.Java并发/ThreadLocal的使用陷阱与内存泄漏.md` |
-| [线程同步](<../blog/1.编程与算法/2.Java并发/8.线程同步.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/线程同步.md` |
-| [FutureTask构建高效缓存](<../blog/1.编程与算法/2.Java并发/9.FutureTask构建高效缓存.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/FutureTask构建高效缓存.md` |
-| [类加载机制](<../blog/1.编程与算法/3.JVM/1.类加载机制.md>) | 合并 | M03 | `blog/1.编程与算法/3.JVM/类加载机制与委托规则.md` |
-| [Java运行时内存区域](<../blog/1.编程与算法/3.JVM/2.Java运行时内存区域.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/Java运行时内存区域.md` |
-| [垃圾回收](<../blog/1.编程与算法/3.JVM/3.垃圾回收.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/垃圾回收.md` |
-| [垃圾回收器](<../blog/1.编程与算法/3.JVM/4.垃圾回收器.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/垃圾回收器.md` |
-| [JDK自带的性能监控工具](<../blog/1.编程与算法/3.JVM/5.JDK自带的性能监控工具.md>) | 合并 | M09 | `blog/1.编程与算法/3.JVM/JVM运行参数与诊断工具.md` |
-| [字节码解释器和JIT](<../blog/1.编程与算法/3.JVM/6.字节码解释器和JIT.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/字节码解释器和JIT.md` |
-| [JVM运行参数](<../blog/1.编程与算法/3.JVM/7.JVM运行参数.md>) | 合并 | M09 | `blog/1.编程与算法/3.JVM/JVM运行参数与诊断工具.md` |
+| [使用hsdb查看运行时类](<../blog/1.编程与算法/3.JVM/9.JVM运行参数与诊断工具.md#hsdb>) | 合并 | M09 | `blog/1.编程与算法/3.JVM/JVM运行参数与诊断工具.md` |
+| [ServiceLoader](<../blog/1.编程与算法/1.Java基础/3.JavaSPI与ServiceLoader加载机制.md>) | 保留 | — | `blog/1.编程与算法/1.Java基础/ServiceLoader.md` |
+| [JMM](<../blog/1.编程与算法/2.Java并发/2.Java内存模型.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/JMM.md` |
+| [CPU内存模型和LOCK指令](<../blog/1.编程与算法/2.Java并发/1.CPU内存模型与LOCK指令.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/CPU内存模型和LOCK指令.md` |
+| [volatile](<../blog/1.编程与算法/2.Java并发/3.volatile原理与使用边界.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/volatile.md` |
+| [synchronized](<../blog/1.编程与算法/2.Java并发/4.synchronized原理与实现.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/synchronized.md` |
+| [AQS及其实现](<../blog/1.编程与算法/2.Java并发/5.AQS与线程同步实践.md#aqs-internals>) | 保留 | — | `blog/1.编程与算法/2.Java并发/AQS及其实现.md` |
+| [线程池剖析](<../blog/1.编程与算法/2.Java并发/6.Java线程池、任务调度与FutureTask应用.md#thread-pool>) | 保留 | — | `blog/1.编程与算法/2.Java并发/线程池剖析.md` |
+| [ThreadLocal内存泄漏](<../blog/1.编程与算法/2.Java并发/7.ThreadLocal：线程隔离、工厂误用与内存泄漏.md#thread-local-lifetime>) | 合并 | M08 | `blog/1.编程与算法/2.Java并发/ThreadLocal的使用陷阱与内存泄漏.md` |
+| [线程同步](<../blog/1.编程与算法/2.Java并发/5.AQS与线程同步实践.md#condition-example>) | 保留 | — | `blog/1.编程与算法/2.Java并发/线程同步.md` |
+| [FutureTask构建高效缓存](<../blog/1.编程与算法/2.Java并发/6.Java线程池、任务调度与FutureTask应用.md#future-cache>) | 保留 | — | `blog/1.编程与算法/2.Java并发/FutureTask构建高效缓存.md` |
+| [类加载机制](<../blog/1.编程与算法/3.JVM/1.类加载机制与委托规则.md#class-loading>) | 合并 | M03 | `blog/1.编程与算法/3.JVM/类加载机制与委托规则.md` |
+| [Java运行时内存区域](<../blog/1.编程与算法/3.JVM/5.JVM运行时内存与对象布局.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/Java运行时内存区域.md` |
+| [垃圾回收](<../blog/1.编程与算法/3.JVM/6.垃圾回收原理.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/垃圾回收.md` |
+| [垃圾回收器](<../blog/1.编程与算法/3.JVM/7.垃圾收集器与适用场景.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/垃圾回收器.md` |
+| [JDK自带的性能监控工具](<../blog/1.编程与算法/3.JVM/9.JVM运行参数与诊断工具.md#jdk-tools>) | 合并 | M09 | `blog/1.编程与算法/3.JVM/JVM运行参数与诊断工具.md` |
+| [字节码解释器和JIT](<../blog/1.编程与算法/3.JVM/8.JVM执行与优化：字节码、JIT与FastThrow.md#execution-mechanisms>) | 保留 | — | `blog/1.编程与算法/3.JVM/字节码解释器和JIT.md` |
+| [JVM运行参数](<../blog/1.编程与算法/3.JVM/9.JVM运行参数与诊断工具.md#jvm-flags>) | 合并 | M09 | `blog/1.编程与算法/3.JVM/JVM运行参数与诊断工具.md` |
 | [SpringIOC](<../blog/2.框架与组件/1.Spring/0.SpringIOC.md>) | 合并 | M13 | `blog/2.框架与组件/1.Spring/Spring容器与循环依赖.md` |
 | [Spring循环依赖](<../blog/2.框架与组件/1.Spring/1.Spring循环依赖.md>) | 合并 | M13 | `blog/2.框架与组件/1.Spring/Spring容器与循环依赖.md` |
 | [SpingAop](<../blog/2.框架与组件/1.Spring/2.SpingAop.md>) | 合并 | M14 | `blog/2.框架与组件/1.Spring/Spring AOP与代理机制.md` |
@@ -814,10 +814,10 @@ blog/
 | [关于Dubbo的重试机制](<../blog/2.框架与组件/3.RPC与Dubbo/7.关于Dubbo的重试机制.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/关于Dubbo的重试机制.md` |
 | [使用msgpack实体增加字段序列异常](<../blog/2.框架与组件/3.RPC与Dubbo/8.使用msgpack实体增加字段序列异常.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/使用msgpack实体增加字段序列异常.md` |
 | [看源码的姿势](<../blog/5.架构与工程实践/6.问题排查方法/0.看源码的姿势.md>) | 保留 | — | `blog/5.架构与工程实践/6.问题排查方法/看源码的姿势.md` |
-| [while(true)和for(;;)分析](<../blog/1.编程与算法/1.Java基础/1.while(true)和for(;;)分析.md>) | 保留 | — | `blog/1.编程与算法/1.Java基础/while(true)和for(;;)分析.md` |
+| [while(true)和for(;;)分析](<../blog/1.编程与算法/3.JVM/8.JVM执行与优化：字节码、JIT与FastThrow.md#loop-bytecode>) | 保留 | — | `blog/1.编程与算法/1.Java基础/while(true)和for(;;)分析.md` |
 | [Junit源码分析](<../blog/2.框架与组件/8.测试/2.Junit源码分析.md>) | 保留 | — | `blog/2.框架与组件/8.测试/Junit源码分析.md` |
-| [URLClassPath源码分析](<../blog/1.编程与算法/3.JVM/3.URLClassPath源码分析.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/URLClassPath源码分析.md` |
-| [Tomcat类加载器](<../blog/1.编程与算法/3.JVM/4.Tomcat类加载器.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/Tomcat类加载器.md` |
+| [URLClassPath源码分析](<../blog/1.编程与算法/3.JVM/2.URLClassLoader与URLClassPath源码分析.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/URLClassPath源码分析.md` |
+| [Tomcat类加载器](<../blog/1.编程与算法/3.JVM/3.Tomcat类加载器与应用隔离.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/Tomcat类加载器.md` |
 | [slf4j加载实现](<../blog/2.框架与组件/6.日志/5.slf4j加载实现.md>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
 | [Camel的Exchange分析](<../blog/2.框架与组件/5.Camel与表达式/6.Camel的Exchange分析.md>) | 保留 | — | `blog/2.框架与组件/5.Camel与表达式/Camel的Exchange分析.md` |
 | [HttpClient（一）连接池](<../blog/2.框架与组件/4.HttpClient/7.HttpClient（一）连接池.md>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient（一）连接池.md` |
@@ -828,7 +828,7 @@ blog/
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [时区与时间：Mysql，JDBC，JVM](<../blog/1.编程与算法/4.数值与时间/1.时区与时间：Mysql，JDBC，JVM.md>) | 合并 | M20 | `blog/1.编程与算法/4.数值与时间/时间与时区：JVM、JDBC与MySQL.md` |
+| [时区与时间：Mysql，JDBC，JVM](<../blog/1.编程与算法/4.数值与时间/1.时间与时区：JVM、JDBC与MySQL.md#jdbc-mysql-time>) | 合并 | M20 | `blog/1.编程与算法/4.数值与时间/时间与时区：JVM、JDBC与MySQL.md` |
 | [MySql和B+树](<../blog/3.数据库与分布式/1.MySQL/2.MySql和B+树.md>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/MySql和B+树.md` |
 | [Mysql_InnoDB锁](<../blog/3.数据库与分布式/1.MySQL/3.Mysql_InnoDB锁.md>) | 合并 | M24 | `blog/3.数据库与分布式/1.MySQL/InnoDB锁与死锁分析.md` |
 | [Mysql事务及其隔离级别](<../blog/3.数据库与分布式/1.MySQL/4.Mysql事务及其隔离级别.md>) | 合并 | M23 | `blog/3.数据库与分布式/1.MySQL/MySQL事务隔离与MVCC.md` |
@@ -840,7 +840,7 @@ blog/
 | [left_join时on后多条件AND](<../blog/3.数据库与分布式/1.MySQL/10.left_join时on后多条件AND.md>) | 合并 | M22 | `blog/3.数据库与分布式/1.MySQL/SQL语义陷阱：LEFT JOIN与NULL.md` |
 | [Mysql索引优化](<../blog/3.数据库与分布式/1.MySQL/11.Mysql索引优化.md>) | 合并 | M21 | `blog/3.数据库与分布式/1.MySQL/MySQL执行计划与索引优化.md` |
 | [Mysql对Null的判断](<../blog/3.数据库与分布式/1.MySQL/12.Mysql对Null的判断.md>) | 合并 | M22 | `blog/3.数据库与分布式/1.MySQL/SQL语义陷阱：LEFT JOIN与NULL.md` |
-| [JDBC的时区调停](<../blog/1.编程与算法/4.数值与时间/13.JDBC的时区调停.md>) | 合并 | M20 | `blog/1.编程与算法/4.数值与时间/时间与时区：JVM、JDBC与MySQL.md` |
+| [JDBC的时区调停](<../blog/1.编程与算法/4.数值与时间/1.时间与时区：JVM、JDBC与MySQL.md#timezone-case>) | 合并 | M20 | `blog/1.编程与算法/4.数值与时间/时间与时区：JVM、JDBC与MySQL.md` |
 | [分库分表](<../blog/3.数据库与分布式/1.MySQL/14.分库分表.md>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/分库分表.md` |
 | [Mysql如何保证数据不丢失](<../blog/3.数据库与分布式/1.MySQL/15.Mysql如何保证数据不丢失.md>) | 保留 | — | `blog/3.数据库与分布式/1.MySQL/Mysql如何保证数据不丢失.md` |
 
@@ -916,8 +916,8 @@ blog/
 
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
-| [排序](<../blog/1.编程与算法/6.算法/1.排序.md>) | 保留 | — | `blog/1.编程与算法/6.算法/排序.md` |
-| [算法题型总结](<../blog/1.编程与算法/6.算法/2.算法题型总结.md>) | 保留 | — | `blog/1.编程与算法/6.算法/算法题型总结.md` |
+| [排序](<../blog/1.编程与算法/6.算法/1.常见排序算法与实现.md>) | 保留 | — | `blog/1.编程与算法/6.算法/排序.md` |
+| [算法题型总结](<../blog/1.编程与算法/6.算法/3.数组与字符串常用解法.md#array-patterns>) | 保留 | — | `blog/1.编程与算法/6.算法/算法题型总结.md` |
 
 ### 原目录：10.工具
 
