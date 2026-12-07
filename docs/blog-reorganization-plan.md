@@ -1,6 +1,6 @@
 # Blog文章体系与目录重规划
 
-日期：2026-12-07。状态：8个主题目录已调整；编程与算法已按确认方案整理为33篇，其余主题的合并、导读与归档仍为后续规划。
+日期：2026-12-07。状态：8个主题目录已调整；编程与算法已按确认方案整理为33篇，框架与组件已按确认方案由45篇整理为25篇，其余主题的合并、导读与归档仍为后续规划。
 
 ## 整理目标
 
@@ -20,7 +20,7 @@
 
 ## 当前目录（已调整）
 
-已采用两层编号目录，兼容现有README遍历和Hexo分类工具。目录调整阶段保留了261篇独立文章；随后编程与算法按确认方案由50篇整理为33篇。该模块当前方案见[编程与算法调整记录](programming-article-reorganization.md)，下文全站合并清单保留为初版规划快照。
+已采用两层编号目录，兼容现有README遍历和Hexo分类工具。目录调整阶段保留了261篇独立文章；随后编程与算法按确认方案由50篇整理为33篇。该模块当前方案见[编程与算法调整记录](programming-article-reorganization.md)，框架与组件当前方案见[框架与组件调整记录](framework-article-reorganization.md)。下文全站合并清单保留为初版规划快照。
 
 ```text
 blog/
@@ -192,10 +192,10 @@ blog/
 
 来源：
 
-- [SLF4J日志框架](<../blog/2.框架与组件/6.日志/7.SLF4J日志框架.md>)
-- [slf4j加载实现](<../blog/2.框架与组件/6.日志/5.slf4j加载实现.md>)
-- [这不是我想要的日志](<../blog/2.框架与组件/6.日志/3.这不是我想要的日志.md>)
-- [proxool的log4j冲突](<../blog/2.框架与组件/6.日志/16.proxool的log4j冲突.md>)
+- [SLF4J日志框架](<../blog/2.框架与组件/6.日志/1.SLF4J加载、桥接与日志冲突排查.md#slf4j-usage>)
+- [slf4j加载实现](<../blog/2.框架与组件/6.日志/1.SLF4J加载、桥接与日志冲突排查.md#slf4j-binding>)
+- [这不是我想要的日志](<../blog/2.框架与组件/6.日志/1.SLF4J加载、桥接与日志冲突排查.md#slf4j-simple-case>)
+- [proxool的log4j冲突](<../blog/2.框架与组件/6.日志/1.SLF4J加载、桥接与日志冲突排查.md#proxool-case>)
 
 章节顺序：门面、实现与桥接 → 绑定加载源码 → 实际绑定确认 → slf4j-simple误绑定 → proxool兼容；标注源码对应的SLF4J版本。
 
@@ -276,8 +276,8 @@ blog/
 
 来源：
 
-- [断言](<../blog/2.框架与组件/8.测试/4.断言.md>)
-- [单元测试才是绩效的保命符](<../blog/2.框架与组件/8.测试/1.单元测试才是绩效的保命符.md>)
+- [断言](<../blog/2.框架与组件/8.测试/1.单元测试、断言与CSV回归案例.md#assertions>)
+- [单元测试才是绩效的保命符](<../blog/2.框架与组件/8.测试/1.单元测试、断言与CSV回归案例.md#csv-regression-case>)
 
 章节顺序：Java assert与测试断言的区别 → CSV分隔符和首行案例 → 边界输入 → 回归检查；JUnit源码独立保留。
 
@@ -298,8 +298,8 @@ blog/
 
 来源：
 
-- [SpringIOC](<../blog/2.框架与组件/1.Spring/0.SpringIOC.md>)
-- [Spring循环依赖](<../blog/2.框架与组件/1.Spring/1.Spring循环依赖.md>)
+- [SpringIOC](<../blog/2.框架与组件/1.Spring/1.Spring容器启动、Bean生命周期与循环依赖.md#spring-container>)
+- [Spring循环依赖](<../blog/2.框架与组件/1.Spring/1.Spring容器启动、Bean生命周期与循环依赖.md#circular-dependencies>)
 
 章节顺序：IOC职责 → Bean创建和注入 → 循环依赖处理 → 适用边界。
 
@@ -309,8 +309,8 @@ blog/
 
 来源：
 
-- [SpingAop](<../blog/2.框架与组件/1.Spring/2.SpingAop.md>)
-- [SpingAopProxy](<../blog/2.框架与组件/1.Spring/4.SpingAopProxy.md>)
+- [SpingAop](<../blog/2.框架与组件/1.Spring/2.SpringAOP与代理机制.md#spring-aop>)
+- [SpingAopProxy](<../blog/2.框架与组件/1.Spring/2.SpringAOP与代理机制.md#aop-proxies>)
 
 章节顺序：切面概念 → 代理构建 → JDK与CGLIB → 调用链 → 代理使用边界。
 
@@ -320,8 +320,8 @@ blog/
 
 来源：
 
-- [Spring注解Import](<../blog/2.框架与组件/1.Spring/5.Spring注解Import.md>)
-- [Springboot自动配置](<../blog/2.框架与组件/1.Spring/11.Springboot自动配置.md>)
+- [Spring注解Import](<../blog/2.框架与组件/1.Spring/4.SpringBoot启动：配置读取、Import与自动配置.md#spring-import>)
+- [Springboot自动配置](<../blog/2.框架与组件/1.Spring/4.SpringBoot启动：配置读取、Import与自动配置.md#auto-configuration>)
 
 章节顺序：Import入口 → 配置类导入 → 自动配置加载流程 → 条件与扩展；配置文件读取顺序独立保留并建立链接。
 
@@ -626,8 +626,8 @@ blog/
 
 来源：
 
-- [IO](<../blog/2.框架与组件/2.Netty/1.IO.md>)
-- [同步异步和阻塞非阻塞](<../blog/2.框架与组件/2.Netty/3.同步异步和阻塞非阻塞.md>)
+- [IO](<../blog/2.框架与组件/2.Netty/1.JavaIO模型：同步异步、阻塞非阻塞与NIO.md#java-nio>)
+- [同步异步和阻塞非阻塞](<../blog/2.框架与组件/2.Netty/1.JavaIO模型：同步异步、阻塞非阻塞与NIO.md#io-dimensions>)
 
 章节顺序：两个维度的定义 → 常见IO模型 → 系统调用与通知 → Java接口映射 → 示例对照；零拷贝和Netty实现另文保留。
 
@@ -637,8 +637,8 @@ blog/
 
 来源：
 
-- [为什么我的EL在测试和线上环境结果不同](<../blog/2.框架与组件/5.Camel与表达式/1.为什么我的EL在测试和线上环境结果不同.md>)
-- [el中函数调用结果始终为null](<../blog/2.框架与组件/5.Camel与表达式/1.el中函数调用结果始终为null.md>)
+- [为什么我的EL在测试和线上环境结果不同](<../blog/2.框架与组件/5.Camel与表达式/2.流程执行异常排查：EL分支、环境配置与Camel启动.md#environment-flow-case>)
+- [el中函数调用结果始终为null](<../blog/2.框架与组件/5.Camel与表达式/2.流程执行异常排查：EL分支、环境配置与Camel启动.md#el-branch-case>)
 
 章节顺序：实际执行的流程和表达式 → 环境配置匹配案例 → 条件分支未执行案例 → 记录实际输入和执行路径。
 
@@ -680,11 +680,11 @@ blog/
 | 原文章 | 操作 | 组号 | 目标路径 |
 | --- | --- | --- | --- |
 | [TroubleShooting方法论](<../blog/5.架构与工程实践/6.问题排查方法/0.TroubleShooting方法论.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
-| [为什么我的EL在测试和线上环境结果不同](<../blog/2.框架与组件/5.Camel与表达式/1.为什么我的EL在测试和线上环境结果不同.md>) | 合并 | M43 | `blog/2.框架与组件/5.Camel与表达式/EL表达式排查：配置匹配与条件分支.md` |
-| [fastjson升级不兼容的问题](<../blog/2.框架与组件/7.序列化/2.fastjson升级不兼容的问题.md>) | 保留 | — | `blog/2.框架与组件/7.序列化/fastjson升级不兼容的问题.md` |
-| [这不是我想要的日志](<../blog/2.框架与组件/6.日志/3.这不是我想要的日志.md>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
+| [为什么我的EL在测试和线上环境结果不同](<../blog/2.框架与组件/5.Camel与表达式/2.流程执行异常排查：EL分支、环境配置与Camel启动.md#environment-flow-case>) | 合并 | M43 | `blog/2.框架与组件/5.Camel与表达式/EL表达式排查：配置匹配与条件分支.md` |
+| [fastjson升级不兼容的问题](<../blog/2.框架与组件/7.序列化/1.JSON反序列化：Gson对象构造与Fastjson类型兼容.md#fastjson-compatibility>) | 保留 | — | `blog/2.框架与组件/7.序列化/fastjson升级不兼容的问题.md` |
+| [这不是我想要的日志](<../blog/2.框架与组件/6.日志/1.SLF4J加载、桥接与日志冲突排查.md#slf4j-simple-case>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
 | [模糊的异常信息让人蒙圈](<../blog/5.架构与工程实践/6.问题排查方法/4.模糊的异常信息让人蒙圈.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
-| [刚发现的虫子原来很早之前就有了](<../blog/2.框架与组件/5.Camel与表达式/5.刚发现的虫子原来很早之前就有了.md>) | 保留 | — | `blog/2.框架与组件/5.Camel与表达式/刚发现的虫子原来很早之前就有了.md` |
+| [刚发现的虫子原来很早之前就有了](<../blog/2.框架与组件/5.Camel与表达式/2.流程执行异常排查：EL分支、环境配置与Camel启动.md#camel-startup-case>) | 保留 | — | `blog/2.框架与组件/5.Camel与表达式/刚发现的虫子原来很早之前就有了.md` |
 | [发现冲突，解决冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#duplicate-class-case>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
 | [小心JS中数字精度损失](<../blog/1.编程与算法/4.数值与时间/2.数值精度与类型转换：Java、EL与JavaScript.md#javascript-integer-case>) | 合并 | M07 | `blog/1.编程与算法/4.数值与时间/数值精度陷阱：Java、EL与JavaScript.md` |
 | [STFP报错Connection_reset](<../blog/4.系统网络与安全/4.文件传输/8.STFP报错Connection_reset.md>) | 合并 | M39 | `blog/4.系统网络与安全/4.文件传输/SFTP连接异常与抓包分析.md` |
@@ -695,8 +695,8 @@ blog/
 | [Http上传文件的Content-Type格式](<../blog/4.系统网络与安全/2.HTTP与网络/13.Http上传文件的Content-Type格式.md>) | 合并 | M37 | `blog/4.系统网络与安全/2.HTTP与网络/HTTP请求体与消息边界.md` |
 | [nginx反向代理自调用时小心Header里的host](<../blog/4.系统网络与安全/3.Nginx/14.nginx反向代理自调用时小心Header里的host.md>) | 保留 | — | `blog/4.系统网络与安全/3.Nginx/nginx反向代理自调用时小心Header里的host.md` |
 | [Webmethod的IS加入Cluster异常](<../blog/3.数据库与分布式/5.分布式原理/15.Webmethod的IS加入Cluster异常.md>) | 保留 | — | `blog/3.数据库与分布式/5.分布式原理/Webmethod的IS加入Cluster异常.md` |
-| [proxool的log4j冲突](<../blog/2.框架与组件/6.日志/16.proxool的log4j冲突.md>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
-| [el中函数调用结果始终为null](<../blog/2.框架与组件/5.Camel与表达式/1.el中函数调用结果始终为null.md>) | 合并 | M43 | `blog/2.框架与组件/5.Camel与表达式/EL表达式排查：配置匹配与条件分支.md` |
+| [proxool的log4j冲突](<../blog/2.框架与组件/6.日志/1.SLF4J加载、桥接与日志冲突排查.md#proxool-case>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
+| [el中函数调用结果始终为null](<../blog/2.框架与组件/5.Camel与表达式/2.流程执行异常排查：EL分支、环境配置与Camel启动.md#el-branch-case>) | 合并 | M43 | `blog/2.框架与组件/5.Camel与表达式/EL表达式排查：配置匹配与条件分支.md` |
 | [Debug时科学观察变量](<../blog/5.架构与工程实践/6.问题排查方法/2.Debug时科学观察变量.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
 | [Debug时加的观察变量影响了debug](<../blog/5.架构与工程实践/6.问题排查方法/3.Debug时加的观察变量影响了debug.md>) | 合并 | M01 | `blog/5.架构与工程实践/6.问题排查方法/问题排查方法：证据、日志与Debug.md` |
 | [ClassNotFound与类加载的全盘委托机制](<../blog/1.编程与算法/3.JVM/1.类加载机制与委托规则.md#class-loading-case>) | 合并 | M03 | `blog/1.编程与算法/3.JVM/类加载机制与委托规则.md` |
@@ -706,11 +706,11 @@ blog/
 | [FTP和sshuttle的故事](<../blog/6.研发工具/4.远程访问/2.FTP和sshuttle的故事.md>) | 合并 | M40 | `blog/6.研发工具/4.远程访问/sshuttle使用与FTP代理边界.md` |
 | [方法返回集合的副本，避免污染](<../blog/1.编程与算法/1.Java基础/2.Map的实现与共享集合边界.md#shared-map-case>) | 合并 | M44 | `blog/1.编程与算法/1.Java基础/Map与共享集合的边界.md` |
 | [签名验证异常](<../blog/4.系统网络与安全/2.HTTP与网络/4.签名验证异常.md>) | 合并 | M36 | `blog/4.系统网络与安全/2.HTTP与网络/URI结构、编码与路径语义.md` |
-| [HttpClient未设置connectTimeout导致线程池耗尽](<../blog/2.框架与组件/4.HttpClient/5.HttpClient未设置connectTimeout导致线程池耗尽.md>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient未设置connectTimeout导致线程池耗尽.md` |
+| [HttpClient未设置connectTimeout导致线程池耗尽](<../blog/2.框架与组件/4.HttpClient/2.HttpClient超时配置与故障排查.md#thread-exhaustion-case>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient未设置connectTimeout导致线程池耗尽.md` |
 | [用tcpdump、wireShark分析sftp连接时readtimeout](<../blog/4.系统网络与安全/4.文件传输/6.用tcpdump、wireShark分析sftp连接时readtimeout.md>) | 合并 | M39 | `blog/4.系统网络与安全/4.文件传输/SFTP连接异常与抓包分析.md` |
 | [MQ积压2亿了](<../blog/3.数据库与分布式/4.消息队列/7.MQ积压2亿了.md>) | 合并 | M06 | `blog/3.数据库与分布式/4.消息队列/MQ积压与消费速率异常排查.md` |
 | [MQ消费出现陡增和断崖](<../blog/3.数据库与分布式/4.消息队列/8.MQ消费出现陡增和断崖.md>) | 合并 | M06 | `blog/3.数据库与分布式/4.消息队列/MQ积压与消费速率异常排查.md` |
-| [抓包分析http请求超时](<../blog/2.框架与组件/4.HttpClient/9.抓包分析http请求超时.md>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/抓包分析http请求超时.md` |
+| [抓包分析http请求超时](<../blog/2.框架与组件/4.HttpClient/2.HttpClient超时配置与故障排查.md#network-timeout-case>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/抓包分析http请求超时.md` |
 | [CPU飚高排查](<../blog/1.编程与算法/3.JVM/10.CPU飙高排查：从GC线程到日志冲突.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/CPU飚高排查.md` |
 | [commons-io依赖冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#commons-io-case>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
 | [wsdl获取逻辑修改事故的复盘](<../blog/5.架构与工程实践/2.抽象与重构/12.wsdl获取逻辑修改事故的复盘.md>) | 保留 | — | `blog/5.架构与工程实践/2.抽象与重构/wsdl获取逻辑修改事故的复盘.md` |
@@ -719,7 +719,7 @@ blog/
 | [内存飚高排查（二）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#async-log-case>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
 | [内存飚高排查（三）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#finalizer-case>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
 | [内存飚高排查（四）](<../blog/1.编程与算法/3.JVM/11.Java内存异常排查：四个案例.md#ftp-retention-case>) | 合并 | M05 | `blog/1.编程与算法/3.JVM/Java内存异常排查：四个案例.md` |
-| [单元测试才是绩效的保命符](<../blog/2.框架与组件/8.测试/1.单元测试才是绩效的保命符.md>) | 合并 | M11 | `blog/2.框架与组件/8.测试/单元测试：断言、边界与回归案例.md` |
+| [单元测试才是绩效的保命符](<../blog/2.框架与组件/8.测试/1.单元测试、断言与CSV回归案例.md#csv-regression-case>) | 合并 | M11 | `blog/2.框架与组件/8.测试/单元测试：断言、边界与回归案例.md` |
 | [el表达式与BigDecimal](<../blog/1.编程与算法/4.数值与时间/2.数值精度与类型转换：Java、EL与JavaScript.md#el-division-case>) | 合并 | M07 | `blog/1.编程与算法/4.数值与时间/数值精度陷阱：Java、EL与JavaScript.md` |
 | [因浮点精度损失了1分钱](<../blog/1.编程与算法/4.数值与时间/2.数值精度与类型转换：Java、EL与JavaScript.md#money-precision-case>) | 合并 | M07 | `blog/1.编程与算法/4.数值与时间/数值精度陷阱：Java、EL与JavaScript.md` |
 
@@ -738,15 +738,15 @@ blog/
 | [包冲突](<../blog/1.编程与算法/3.JVM/4.Java类冲突：原理、定位与案例.md#class-conflict-principles>) | 合并 | M02 | `blog/1.编程与算法/3.JVM/Java类冲突：原理、定位与案例.md` |
 | [String](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#string-operations>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
 | [Map](<../blog/1.编程与算法/1.Java基础/2.Map的实现与共享集合边界.md#map-internals>) | 合并 | M44 | `blog/1.编程与算法/1.Java基础/Map与共享集合的边界.md` |
-| [断言](<../blog/2.框架与组件/8.测试/4.断言.md>) | 合并 | M11 | `blog/2.框架与组件/8.测试/单元测试：断言、边界与回归案例.md` |
+| [断言](<../blog/2.框架与组件/8.测试/1.单元测试、断言与CSV回归案例.md#assertions>) | 合并 | M11 | `blog/2.框架与组件/8.测试/单元测试：断言、边界与回归案例.md` |
 | [工厂类中使用ThreadLocal的陷阱](<../blog/1.编程与算法/2.Java并发/7.ThreadLocal：线程隔离、工厂误用与内存泄漏.md#thread-local-factory>) | 合并 | M08 | `blog/1.编程与算法/2.Java并发/ThreadLocal的使用陷阱与内存泄漏.md` |
 | [误用BlockingQueue方法导致日志丢失](<../blog/1.编程与算法/2.Java并发/8.BlockingQueue方法语义与异步日志丢失.md>) | 保留 | — | `blog/1.编程与算法/2.Java并发/误用BlockingQueue方法导致日志丢失.md` |
-| [SLF4J日志框架](<../blog/2.框架与组件/6.日志/7.SLF4J日志框架.md>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
+| [SLF4J日志框架](<../blog/2.框架与组件/6.日志/1.SLF4J加载、桥接与日志冲突排查.md#slf4j-usage>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
 | [System.currentTimeMillis()与GMT](<../blog/1.编程与算法/4.数值与时间/1.时间与时区：JVM、JDBC与MySQL.md#epoch-time>) | 合并 | M20 | `blog/1.编程与算法/4.数值与时间/时间与时区：JVM、JDBC与MySQL.md` |
 | [StringEscapeUtils](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#string-escaping>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
 | [文件正确写入bom](<../blog/1.编程与算法/1.Java基础/1.Java字符串与文本处理.md#text-bom>) | 合并 | M10 | `blog/1.编程与算法/1.Java基础/字符串编码、转义与BOM.md` |
 | [echo无法清空日志](<../blog/4.系统网络与安全/1.Linux/11.echo无法清空日志.md>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/echo无法清空日志.md` |
-| [Gson如何实例化类](<../blog/2.框架与组件/7.序列化/12.Gson如何实例化类.md>) | 保留 | — | `blog/2.框架与组件/7.序列化/Gson如何实例化类.md` |
+| [Gson如何实例化类](<../blog/2.框架与组件/7.序列化/1.JSON反序列化：Gson对象构造与Fastjson类型兼容.md#gson-construction>) | 保留 | — | `blog/2.框架与组件/7.序列化/Gson如何实例化类.md` |
 | [Java异常堆栈丢失仅剩一行](<../blog/1.编程与算法/3.JVM/8.JVM执行与优化：字节码、JIT与FastThrow.md#fast-throw-case>) | 保留 | — | `blog/1.编程与算法/3.JVM/Java异常堆栈丢失仅剩一行.md` |
 | [SFTP和FTPS，HTTPS](<../blog/4.系统网络与安全/5.加密与认证/14.SFTP和FTPS，HTTPS.md>) | 保留 | — | `blog/4.系统网络与安全/5.加密与认证/SFTP和FTPS，HTTPS.md` |
 | [使用hsdb查看运行时类](<../blog/1.编程与算法/3.JVM/9.JVM运行参数与诊断工具.md#hsdb>) | 合并 | M09 | `blog/1.编程与算法/3.JVM/JVM运行参数与诊断工具.md` |
@@ -767,18 +767,18 @@ blog/
 | [JDK自带的性能监控工具](<../blog/1.编程与算法/3.JVM/9.JVM运行参数与诊断工具.md#jdk-tools>) | 合并 | M09 | `blog/1.编程与算法/3.JVM/JVM运行参数与诊断工具.md` |
 | [字节码解释器和JIT](<../blog/1.编程与算法/3.JVM/8.JVM执行与优化：字节码、JIT与FastThrow.md#execution-mechanisms>) | 保留 | — | `blog/1.编程与算法/3.JVM/字节码解释器和JIT.md` |
 | [JVM运行参数](<../blog/1.编程与算法/3.JVM/9.JVM运行参数与诊断工具.md#jvm-flags>) | 合并 | M09 | `blog/1.编程与算法/3.JVM/JVM运行参数与诊断工具.md` |
-| [SpringIOC](<../blog/2.框架与组件/1.Spring/0.SpringIOC.md>) | 合并 | M13 | `blog/2.框架与组件/1.Spring/Spring容器与循环依赖.md` |
-| [Spring循环依赖](<../blog/2.框架与组件/1.Spring/1.Spring循环依赖.md>) | 合并 | M13 | `blog/2.框架与组件/1.Spring/Spring容器与循环依赖.md` |
-| [SpingAop](<../blog/2.框架与组件/1.Spring/2.SpingAop.md>) | 合并 | M14 | `blog/2.框架与组件/1.Spring/Spring AOP与代理机制.md` |
-| [Spring事务](<../blog/2.框架与组件/1.Spring/3.Spring事务.md>) | 保留 | — | `blog/2.框架与组件/1.Spring/Spring事务.md` |
-| [SpingAopProxy](<../blog/2.框架与组件/1.Spring/4.SpingAopProxy.md>) | 合并 | M14 | `blog/2.框架与组件/1.Spring/Spring AOP与代理机制.md` |
-| [Spring注解Import](<../blog/2.框架与组件/1.Spring/5.Spring注解Import.md>) | 合并 | M15 | `blog/2.框架与组件/1.Spring/Spring Boot自动配置与Import机制.md` |
-| [Spring集成第三方组件-JSF](<../blog/2.框架与组件/1.Spring/6.Spring集成第三方组件-JSF.md>) | 保留 | — | `blog/2.框架与组件/1.Spring/Spring集成第三方组件-JSF.md` |
-| [Spring集成第三方组件-Mybatis](<../blog/2.框架与组件/1.Spring/7.Spring集成第三方组件-Mybatis.md>) | 保留 | — | `blog/2.框架与组件/1.Spring/Spring集成第三方组件-Mybatis.md` |
-| [Spring集成示例组件实战](<../blog/2.框架与组件/1.Spring/8.Spring集成示例组件实战.md>) | 保留 | — | `blog/2.框架与组件/1.Spring/Spring集成示例组件实战.md` |
-| [Springboot配置文件读取顺序](<../blog/2.框架与组件/1.Spring/9.Springboot配置文件读取顺序.md>) | 保留 | — | `blog/2.框架与组件/1.Spring/Springboot配置文件读取顺序.md` |
-| [扩展接口SmartInitializingSingleton](<../blog/2.框架与组件/1.Spring/10.扩展接口SmartInitializingSingleton.md>) | 保留 | — | `blog/2.框架与组件/1.Spring/扩展接口SmartInitializingSingleton.md` |
-| [Springboot自动配置](<../blog/2.框架与组件/1.Spring/11.Springboot自动配置.md>) | 合并 | M15 | `blog/2.框架与组件/1.Spring/Spring Boot自动配置与Import机制.md` |
+| [SpringIOC](<../blog/2.框架与组件/1.Spring/1.Spring容器启动、Bean生命周期与循环依赖.md#spring-container>) | 合并 | M13 | `blog/2.框架与组件/1.Spring/Spring容器与循环依赖.md` |
+| [Spring循环依赖](<../blog/2.框架与组件/1.Spring/1.Spring容器启动、Bean生命周期与循环依赖.md#circular-dependencies>) | 合并 | M13 | `blog/2.框架与组件/1.Spring/Spring容器与循环依赖.md` |
+| [SpingAop](<../blog/2.框架与组件/1.Spring/2.SpringAOP与代理机制.md#spring-aop>) | 合并 | M14 | `blog/2.框架与组件/1.Spring/Spring AOP与代理机制.md` |
+| [Spring事务](<../blog/2.框架与组件/1.Spring/3.Spring事务：代理、回滚与嵌套调用.md>) | 保留 | — | `blog/2.框架与组件/1.Spring/Spring事务.md` |
+| [SpingAopProxy](<../blog/2.框架与组件/1.Spring/2.SpringAOP与代理机制.md#aop-proxies>) | 合并 | M14 | `blog/2.框架与组件/1.Spring/Spring AOP与代理机制.md` |
+| [Spring注解Import](<../blog/2.框架与组件/1.Spring/4.SpringBoot启动：配置读取、Import与自动配置.md#spring-import>) | 合并 | M15 | `blog/2.框架与组件/1.Spring/Spring Boot自动配置与Import机制.md` |
+| [Spring集成第三方组件-JSF](<../blog/2.框架与组件/1.Spring/5.Spring第三方组件集成：JSF、MyBatis与自定义组件.md#jsf-integration>) | 保留 | — | `blog/2.框架与组件/1.Spring/Spring集成第三方组件-JSF.md` |
+| [Spring集成第三方组件-Mybatis](<../blog/2.框架与组件/1.Spring/5.Spring第三方组件集成：JSF、MyBatis与自定义组件.md#mybatis-integration>) | 保留 | — | `blog/2.框架与组件/1.Spring/Spring集成第三方组件-Mybatis.md` |
+| [Spring集成示例组件实战](<../blog/2.框架与组件/1.Spring/5.Spring第三方组件集成：JSF、MyBatis与自定义组件.md#custom-integration>) | 保留 | — | `blog/2.框架与组件/1.Spring/Spring集成示例组件实战.md` |
+| [Springboot配置文件读取顺序](<../blog/2.框架与组件/1.Spring/4.SpringBoot启动：配置读取、Import与自动配置.md#configuration-loading>) | 保留 | — | `blog/2.框架与组件/1.Spring/Springboot配置文件读取顺序.md` |
+| [扩展接口SmartInitializingSingleton](<../blog/2.框架与组件/1.Spring/1.Spring容器启动、Bean生命周期与循环依赖.md#smart-singleton>) | 保留 | — | `blog/2.框架与组件/1.Spring/扩展接口SmartInitializingSingleton.md` |
+| [Springboot自动配置](<../blog/2.框架与组件/1.Spring/4.SpringBoot启动：配置读取、Import与自动配置.md#auto-configuration>) | 合并 | M15 | `blog/2.框架与组件/1.Spring/Spring Boot自动配置与Import机制.md` |
 | [mvn_clean_deploy出错](<../blog/6.研发工具/2.Maven/1.mvn_clean_deploy出错.md>) | 保留 | — | `blog/6.研发工具/2.Maven/mvn_clean_deploy出错.md` |
 | [mvn_dependency_tree和assembly不一致](<../blog/6.研发工具/2.Maven/2.mvn_dependency_tree和assembly不一致.md>) | 合并 | M17 | `blog/6.研发工具/2.Maven/Maven依赖管理与解析问题.md` |
 | [maven插件的依赖的查找顺序](<../blog/6.研发工具/2.Maven/3.maven插件的依赖的查找顺序.md>) | 保留 | — | `blog/6.研发工具/2.Maven/maven插件的依赖的查找顺序.md` |
@@ -799,30 +799,30 @@ blog/
 | [Maven如何处理循环依赖](<../blog/6.研发工具/2.Maven/18.Maven如何处理循环依赖.md>) | 合并 | M18 | `blog/6.研发工具/2.Maven/Maven多模块依赖与并行构建.md` |
 | [Maven查看模块依赖图](<../blog/6.研发工具/2.Maven/19.Maven查看模块依赖图.md>) | 合并 | M18 | `blog/6.研发工具/2.Maven/Maven多模块依赖与并行构建.md` |
 | [Maven3.x兼容笔记](<../blog/6.研发工具/2.Maven/20.Maven3.x兼容笔记.md>) | 保留 | — | `blog/6.研发工具/2.Maven/Maven3.x兼容笔记.md` |
-| [IO](<../blog/2.框架与组件/2.Netty/1.IO.md>) | 合并 | M42 | `blog/2.框架与组件/2.Netty/IO模型：同步异步与阻塞非阻塞.md` |
-| [零拷贝](<../blog/2.框架与组件/2.Netty/2.零拷贝.md>) | 保留 | — | `blog/2.框架与组件/2.Netty/零拷贝.md` |
-| [Netty聊天室Demo](<../blog/2.框架与组件/2.Netty/3.Netty聊天室Demo.md>) | 保留 | — | `blog/2.框架与组件/2.Netty/Netty聊天室Demo.md` |
-| [Netty核心组件源码分析](<../blog/2.框架与组件/2.Netty/4.Netty核心组件源码分析.md>) | 保留 | — | `blog/2.框架与组件/2.Netty/Netty核心组件源码分析.md` |
-| [Netty高性能分析](<../blog/2.框架与组件/2.Netty/5.Netty高性能分析.md>) | 保留 | — | `blog/2.框架与组件/2.Netty/Netty高性能分析.md` |
-| [Scalable_IO_in_Java](<../blog/2.框架与组件/2.Netty/6.Scalable_IO_in_Java.md>) | 保留 | — | `blog/2.框架与组件/2.Netty/Scalable_IO_in_Java.md` |
-| [Dubbo速览](<../blog/2.框架与组件/3.RPC与Dubbo/1.Dubbo速览.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/Dubbo速览.md` |
-| [Dubbo扩展点](<../blog/2.框架与组件/3.RPC与Dubbo/2.Dubbo扩展点.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/Dubbo扩展点.md` |
+| [IO](<../blog/2.框架与组件/2.Netty/1.JavaIO模型：同步异步、阻塞非阻塞与NIO.md#java-nio>) | 合并 | M42 | `blog/2.框架与组件/2.Netty/IO模型：同步异步与阻塞非阻塞.md` |
+| [零拷贝](<../blog/2.框架与组件/2.Netty/2.零拷贝：操作系统、Java缓冲区与组件实践.md>) | 保留 | — | `blog/2.框架与组件/2.Netty/零拷贝.md` |
+| [Netty聊天室Demo](<../blog/2.框架与组件/2.Netty/5.Netty聊天室：编解码与处理器链实践.md>) | 保留 | — | `blog/2.框架与组件/2.Netty/Netty聊天室Demo.md` |
+| [Netty核心组件源码分析](<../blog/2.框架与组件/2.Netty/4.Netty核心组件与高性能实现.md#netty-components>) | 保留 | — | `blog/2.框架与组件/2.Netty/Netty核心组件源码分析.md` |
+| [Netty高性能分析](<../blog/2.框架与组件/2.Netty/4.Netty核心组件与高性能实现.md#netty-performance>) | 保留 | — | `blog/2.框架与组件/2.Netty/Netty高性能分析.md` |
+| [Scalable_IO_in_Java](<../blog/2.框架与组件/2.Netty/3.ScalableIOinJava：Reactor设计译文.md>) | 保留 | — | `blog/2.框架与组件/2.Netty/Scalable_IO_in_Java.md` |
+| [Dubbo速览](<../blog/2.框架与组件/3.RPC与Dubbo/1.Dubbo架构与服务调用链.md#dubbo-architecture>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/Dubbo速览.md` |
+| [Dubbo扩展点](<../blog/2.框架与组件/3.RPC与Dubbo/2.DubboSPI与扩展点加载.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/Dubbo扩展点.md` |
 | [Dubbo服务发布源码分析](<../blog/2.框架与组件/3.RPC与Dubbo/3.Dubbo服务发布源码分析.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/Dubbo服务发布源码分析.md` |
 | [Dubbo服务引入源码分析](<../blog/2.框架与组件/3.RPC与Dubbo/4.Dubbo服务引入源码分析.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/Dubbo服务引入源码分析.md` |
-| [Dubbo服务调用源码分析](<../blog/2.框架与组件/3.RPC与Dubbo/5.Dubbo服务调用源码分析.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/Dubbo服务调用源码分析.md` |
-| [RPC服务线程池大小及集群规模评估](<../blog/2.框架与组件/3.RPC与Dubbo/6.RPC服务线程池大小及集群规模评估.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/RPC服务线程池大小及集群规模评估.md` |
-| [关于Dubbo的重试机制](<../blog/2.框架与组件/3.RPC与Dubbo/7.关于Dubbo的重试机制.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/关于Dubbo的重试机制.md` |
-| [使用msgpack实体增加字段序列异常](<../blog/2.框架与组件/3.RPC与Dubbo/8.使用msgpack实体增加字段序列异常.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/使用msgpack实体增加字段序列异常.md` |
+| [Dubbo服务调用源码分析](<../blog/2.框架与组件/3.RPC与Dubbo/1.Dubbo架构与服务调用链.md#dubbo-invocation-chains>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/Dubbo服务调用源码分析.md` |
+| [RPC服务线程池大小及集群规模评估](<../blog/2.框架与组件/3.RPC与Dubbo/6.RPC线程池与集群容量评估.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/RPC服务线程池大小及集群规模评估.md` |
+| [关于Dubbo的重试机制](<../blog/2.框架与组件/3.RPC与Dubbo/5.Dubbo超时与重试机制.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/关于Dubbo的重试机制.md` |
+| [使用msgpack实体增加字段序列异常](<../blog/2.框架与组件/7.序列化/2.MessagePack字段变更与兼容性排查.md>) | 保留 | — | `blog/2.框架与组件/3.RPC与Dubbo/使用msgpack实体增加字段序列异常.md` |
 | [看源码的姿势](<../blog/5.架构与工程实践/6.问题排查方法/0.看源码的姿势.md>) | 保留 | — | `blog/5.架构与工程实践/6.问题排查方法/看源码的姿势.md` |
 | [while(true)和for(;;)分析](<../blog/1.编程与算法/3.JVM/8.JVM执行与优化：字节码、JIT与FastThrow.md#loop-bytecode>) | 保留 | — | `blog/1.编程与算法/1.Java基础/while(true)和for(;;)分析.md` |
-| [Junit源码分析](<../blog/2.框架与组件/8.测试/2.Junit源码分析.md>) | 保留 | — | `blog/2.框架与组件/8.测试/Junit源码分析.md` |
+| [Junit源码分析](<../blog/2.框架与组件/8.测试/2.JUnit4测试实例与执行流程源码分析.md>) | 保留 | — | `blog/2.框架与组件/8.测试/Junit源码分析.md` |
 | [URLClassPath源码分析](<../blog/1.编程与算法/3.JVM/2.URLClassLoader与URLClassPath源码分析.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/URLClassPath源码分析.md` |
 | [Tomcat类加载器](<../blog/1.编程与算法/3.JVM/3.Tomcat类加载器与应用隔离.md>) | 保留 | — | `blog/1.编程与算法/3.JVM/Tomcat类加载器.md` |
-| [slf4j加载实现](<../blog/2.框架与组件/6.日志/5.slf4j加载实现.md>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
-| [Camel的Exchange分析](<../blog/2.框架与组件/5.Camel与表达式/6.Camel的Exchange分析.md>) | 保留 | — | `blog/2.框架与组件/5.Camel与表达式/Camel的Exchange分析.md` |
-| [HttpClient（一）连接池](<../blog/2.框架与组件/4.HttpClient/7.HttpClient（一）连接池.md>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient（一）连接池.md` |
-| [HttpClient（二）结构](<../blog/2.框架与组件/4.HttpClient/8.HttpClient（二）结构.md>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient（二）结构.md` |
-| [HttpClient（三）连接池获取连接](<../blog/2.框架与组件/4.HttpClient/9.HttpClient（三）连接池获取连接.md>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient（三）连接池获取连接.md` |
+| [slf4j加载实现](<../blog/2.框架与组件/6.日志/1.SLF4J加载、桥接与日志冲突排查.md#slf4j-binding>) | 合并 | M04 | `blog/2.框架与组件/6.日志/SLF4J：加载、桥接与冲突排查.md` |
+| [Camel的Exchange分析](<../blog/2.框架与组件/5.Camel与表达式/1.CamelExchange与消息流转.md>) | 保留 | — | `blog/2.框架与组件/5.Camel与表达式/Camel的Exchange分析.md` |
+| [HttpClient（一）连接池](<../blog/2.框架与组件/4.HttpClient/1.HttpClient结构、连接池与连接获取.md#connection-pool-config>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient（一）连接池.md` |
+| [HttpClient（二）结构](<../blog/2.框架与组件/4.HttpClient/1.HttpClient结构、连接池与连接获取.md#httpclient-structure>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient（二）结构.md` |
+| [HttpClient（三）连接池获取连接](<../blog/2.框架与组件/4.HttpClient/1.HttpClient结构、连接池与连接获取.md#connection-acquisition>) | 保留 | — | `blog/2.框架与组件/4.HttpClient/HttpClient（三）连接池获取连接.md` |
 
 ### 原目录：4.Mysql
 
@@ -869,7 +869,7 @@ blog/
 | --- | --- | --- | --- |
 | [CPU使用率和负载](<../blog/4.系统网络与安全/1.Linux/1.CPU使用率和负载.md>) | 合并 | M41 | `blog/4.系统网络与安全/1.Linux/Linux CPU负载与进程信息.md` |
 | [Debian包管理](<../blog/4.系统网络与安全/1.Linux/2.Debian包管理.md>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/Debian包管理.md` |
-| [同步异步和阻塞非阻塞](<../blog/2.框架与组件/2.Netty/3.同步异步和阻塞非阻塞.md>) | 合并 | M42 | `blog/2.框架与组件/2.Netty/IO模型：同步异步与阻塞非阻塞.md` |
+| [同步异步和阻塞非阻塞](<../blog/2.框架与组件/2.Netty/1.JavaIO模型：同步异步、阻塞非阻塞与NIO.md#io-dimensions>) | 合并 | M42 | `blog/2.框架与组件/2.Netty/IO模型：同步异步与阻塞非阻塞.md` |
 | [User_vs_Kernel](<../blog/4.系统网络与安全/1.Linux/4.User_vs_Kernel.md>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/User_vs_Kernel.md` |
 | [Vim笔记](<../blog/6.研发工具/3.开发环境/5.Vim笔记.md>) | 保留 | — | `blog/6.研发工具/3.开发环境/Vim笔记.md` |
 | [OOM_Killer](<../blog/4.系统网络与安全/1.Linux/6.OOM_Killer.md>) | 保留 | — | `blog/4.系统网络与安全/1.Linux/OOM_Killer.md` |
